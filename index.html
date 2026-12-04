@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural Honey (HS 040900) — India Export Business Model</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fffcf5, #14110b);
+  --ink: light-dark(#231707, #f7efe0);
+  --mut: light-dark(#6c5838, #c7b897);
+  --band: light-dark(#f6a81b, #3d2804);
+  --bandink: light-dark(#231707, #ffe7b3);
+  --card: light-dark(#ffffff, #1f1a11);
+  --line: light-dark(#e9d8b4, #493b21);
+  --leaf: light-dark(#1d6f42, #6ee7a0);
+  --leafbg: light-dark(#e7f6ec, #163322);
+  --red: light-dark(#c62828, #ff8a80);
+  --redbg: light-dark(#fde8e6, #3b1917);
+  --amberbg: light-dark(#fff3d1, #35270b);
+  --pill: light-dark(#fff8e6, #2a2112);
+}
+* { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+}
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+h1 { font-size: clamp(30px, 4.4vw, 46px); text-wrap: balance; }
+h2 { font-size: clamp(22px, 2.8vw, 30px); margin-bottom: 8px; }
+h3 { font-size: 19px; margin-bottom: 6px; }
+p { margin: 0 0 10px; }
+ul { margin: 6px 0 10px 20px; padding: 0; }
+li { margin-bottom: 4px; }
+.small { font-size: 13.5px; color: var(--mut); }
+.top .small { color: inherit; opacity: 0.85; }
+
+.band { padding: clamp(22px, 3.8vw, 46px) max(4.5vw, 16px); }
+.wrap { max-width: 1220px; margin: 0 auto; }
+.top {
+  background: radial-gradient(circle at 85% 15%, color-mix(in srgb, #ffd25a 45%, var(--band)), var(--band));
+  color: var(--bandink);
+  border-bottom: 3px solid var(--ink);
+}
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: clamp(20px, 4vw, 44px);
+  align-items: center;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  margin-bottom: 10px;
+}
+.hero p.lead { font-size: 17px; max-width: 36em; margin-top: 10px; }
+
+/* Live Export Drum Label Summary Card */
+.label {
+  background: var(--card);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  padding: 18px 20px;
+  position: relative;
+  box-shadow: 8px 8px 0 color-mix(in srgb, var(--ink) 24%, transparent);
+}
+.label .hd {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  border-bottom: 2px dashed var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+.label .brand {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1.05;
+  margin: 2px 0;
+}
+.stamp {
+  flex: none;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  border: 3px solid var(--leaf);
+  color: var(--leaf);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font: 800 11px/1.15 "Bricolage Grotesque", sans-serif;
+  text-transform: uppercase;
+  transform: rotate(-10deg);
+  padding: 6px;
+}
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
+.kv span { display: block; font-size: 12.5px; color: var(--mut); font-weight: 600; }
+.kv b {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 20px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.kv b.big { font-size: clamp(24px, 3.4vw, 30px); color: var(--leaf); }
+.kv b.bad { color: var(--red); }
+
+/* Tabs */
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.tabs a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 15px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  background: var(--card);
+  transition: border-color 0.15s, background 0.15s;
+}
+.tabs a:hover { border-color: var(--ink); }
+.tabs a i {
+  font-style: normal;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--band);
+  color: #231707;
+  font-size: 13px;
+  font-weight: 800;
+}
+.tabs a[aria-current="page"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+.tabs a[aria-current="page"] i {
+  background: #f6a81b;
+  color: #231707;
+}
+
+.panel { display: none; }
+.panel.on { display: block; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.box {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+.box.amber { background: var(--amberbg); }
+.box.leaf { background: var(--leafbg); }
+.box.red { background: var(--redbg); }
+
+/* Step 1 HS ladder */
+.ladder div {
+  border-radius: 11px;
+  padding: 11px 14px;
+  margin-bottom: 9px;
+  background: var(--amberbg);
+  border: 1px solid var(--line);
+}
+.ladder div:nth-child(2) { margin-left: 4%; }
+.ladder div:nth-child(3) { margin-left: 8%; background: var(--leafbg); }
+.ladder div:nth-child(4) { margin-left: 12%; background: var(--leafbg); }
+.ladder div:nth-child(5) { margin-left: 16%; background: var(--ink); color: var(--bg); }
+.ladder b { font-family: "Bricolage Grotesque", sans-serif; font-size: 18px; margin-right: 8px; }
+
+/* Controls */
+label.f { display: block; margin: 10px 0 3px; font-weight: 600; font-size: 14.5px; }
+.row { display: flex; align-items: center; gap: 12px; }
+input[type="range"] { flex: 1; accent-color: var(--leaf); height: 38px; cursor: pointer; }
+input[type="number"], select {
+  font: 600 15px "Plus Jakarta Sans", sans-serif;
+  width: 7.2em;
+  padding: 7px 9px;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+}
+input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 2px;
+}
+.out { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; white-space: nowrap; }
+.huge {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.02;
+  color: var(--leaf);
+  margin: 6px 0;
+}
+.huge.bad { color: var(--red); }
+
+button {
+  font: 700 14.5px "Plus Jakarta Sans", sans-serif;
+  min-height: 40px;
+  padding: 6px 15px;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+}
+button.on, button:hover { background: var(--ink); color: var(--bg); }
+.btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+
+/* Tables & Bars */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { font-size: 13px; color: var(--mut); font-weight: 700; }
+tr.win td { background: var(--leafbg); font-weight: 700; }
+td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
+
+.bars div {
+  display: grid;
+  grid-template-columns: 5.8em minmax(0, 1fr) 3.4em;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+.bars s {
+  display: block;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--band);
+  text-decoration: none;
+  transition: width 0.2s;
+}
+.bars .w s { background: var(--leaf); }
+.bars em { font-style: normal; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+
+.meter { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden; margin-top: 6px; }
+.meter s { display: block; height: 100%; background: var(--leaf); text-decoration: none; transition: width 0.2s; }
+
+.rw { display: grid; grid-template-columns: 11.5em minmax(0, 1fr) 6em; gap: 10px; align-items: center; margin-bottom: 4px; }
+.rw label { font-weight: 600; font-size: 14px; line-height: 1.25; }
+.rw input[type="number"] { width: 100%; }
+.rw.two { grid-template-columns: 11.5em minmax(0, 1fr) 3.4em; }
+
+.chk label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 42px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14.5px;
+  cursor: pointer;
+}
+.chk input { width: 20px; height: 20px; accent-color: var(--leaf); flex: none; }
+
+.mk { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5em, 1fr)); gap: 10px; }
+.mk button { border-radius: 12px; text-align: left; padding: 10px 14px; }
+
+.pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--pill);
+  border: 1px solid var(--line);
+}
+.pill.ok { background: var(--leafbg); color: var(--leaf); border-color: var(--leaf); }
+.pill.warn { background: var(--redbg); color: var(--red); border-color: var(--red); }
+
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.kpi-mini {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.kpi-mini span { display: block; font-size: 12.5px; color: var(--mut); font-weight: 600; }
+.kpi-mini b { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; }
+
+.foot { border-top: 1.5px solid var(--line); }
+
+@media (max-width: 860px) {
+  .hero, .cols, .cols3 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .rw, .rw.two { grid-template-columns: minmax(0, 1fr) 5.8em; }
+  .rw.two { grid-template-columns: minmax(0, 1fr) 3.2em; }
+  .rw label { grid-column: 1 / -1; margin-top: 6px; }
+  table { font-size: 13px; }
+  th, td { padding: 6px 5px; }
+  .kv b { font-size: 18px; }
+  .stamp { width: 72px; height: 72px; font-size: 9.5px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .label { transition: transform 0.22s ease; }
+  .label.pop { transform: rotate(-0.4deg) scale(1.01); }
+}
+</style>
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow">Trade Analytics · Export Business Model</span>
+      <h1>Indian Natural Honey: an export plan you can play with</h1>
+      <p class="lead">Interactive six-step prototype for HS 040900 (Natural Honey). Adjust scorecard weights, weekly shipments, CIF price, unit costs, or fixed overhead and watch the live export label recalculate.</p>
+      <p class="small">Market evidence: ITC Trade Map (2025), UK Integrated Online Tariff (<code>0409 00 00 90</code>), UK–India CETA (15 Jul 2026), GOV.UK GBHC450 &amp; Honey Regulations 2015, DGFT Notification 09/2026-27.</p>
+      <div class="btns">
+        <button type="button" id="reset">Reset to base plan</button>
+      </div>
+    </div>
+
+    <div class="label" id="label" aria-live="polite">
+      <div class="hd">
+        <div>
+          <div class="small">Export Shipment Label · Year 1 Plan</div>
+          <div class="brand">Indian Natural Honey (Bulk Drums)</div>
+          <div class="small">HS 0409.00 · UK <span id="lTariffLine">0409 00 00 90</span> · India 0409.00.00</div>
+        </div>
+        <div class="stamp">100%<br>Indian<br>Origin<br>No Blend</div>
+      </div>
+      <div class="grid2">
+        <div class="kv"><span>Chosen first market</span><b id="lMkt">United Kingdom</b></div>
+        <div class="kv"><span>Edge (RCA · Price vs World)</span><b id="lEdge">5.4 · −33%</b></div>
+        <div class="kv"><span>Year-1 volume</span><b id="lVol">120 t (6 FCL)</b></div>
+        <div class="kv"><span>Export revenue</span><b id="lRev">$298,200</b></div>
+        <div class="kv"><span>Profit (base case)</span><b class="big" id="lProf">$22.2k</b></div>
+        <div class="kv"><span>Break-even volume</span><b id="lBe">81 t (68%)</b></div>
+        <div class="kv"><span>Worst-case profit</span><b class="bad" id="lWorst">−$39.8k</b></div>
+        <div class="kv"><span>Border readiness</span><b id="lReady">0%</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <nav class="tabs" aria-label="Six steps">
+      <a href="#product" data-t="product"><i>1</i>Product &amp; code</a>
+      <a href="#edge" data-t="edge"><i>2</i>Prove the edge</a>
+      <a href="#markets" data-t="markets"><i>3</i>Pick the market</a>
+      <a href="#volume" data-t="volume"><i>4</i>How much</a>
+      <a href="#money" data-t="money"><i>5</i>Money &amp; risk</a>
+      <a href="#access" data-t="access"><i>6</i>Can we get in?</a>
+    </nav>
+
+    <!-- STEP 1 -->
+    <section class="panel" id="p-product">
+      <h2>Step 1 · Product &amp; HS address</h2>
+      <div class="kpi-strip">
+        <div class="kpi-mini"><span>India 2025 Exports</span><b>$228.9m</b><span class="small">120,071 tonnes</span></div>
+        <div class="kpi-mini"><span>World Honey Exports</span><b>$2.30bn</b><span class="small">$2,298.0m (2025)</span></div>
+        <div class="kpi-mini"><span>Global Share &amp; Rank</span><b>10.0% · #3</b><span class="small">Behind NZ (#1) &amp; China (#2)</span></div>
+        <div class="kpi-mini"><span>2020 → 2025 Growth</span><b>×2.7 (+22%/yr)</b><span class="small">$83.4m → $228.9m</span></div>
+        <div class="kpi-mini"><span>US Concentration Risk</span><b>77.7%</b><span class="small">$177.8m to one buyer</span></div>
+      </div>
+      <div class="cols">
+        <div class="ladder">
+          <div><b>04</b>Dairy produce; birds' eggs; natural honey · Chapter</div>
+          <div><b>0409</b>Natural honey · Heading</div>
+          <div><b>0409.00</b>Natural honey · 6-digit global standard (Trade Map, MacMap)</div>
+          <div><b>0409 00 00 90</b>Other natural honey (excl. Mānuka) · UK 10-digit line</div>
+          <div><b>04090000</b>Natural honey · India ITC-HS 8-digit (wholly Indian origin)</div>
+        </div>
+        <div class="box amber">
+          <h3>What exactly are we exporting?</h3>
+          <p><strong>100% Indian-origin natural honey</strong> (e.g., wildflower / multi-floral / mustard / eucalyptus), filtered and moisture-standardized, shipped in food-grade <strong>290–300 kg epoxy-lined steel drums</strong> (approx. 20 tonnes per 20-ft FCL container) to UK packers and industrial food brands.</p>
+          <p><strong>Regulatory rule on origin:</strong> India's DGFT export policy requires natural honey under ITC-HS <code>04090000</code> to be <em>wholly obtained of Indian origin with no blending of foreign honey</em>, which aligns directly with the UK–India CETA wholly-obtained Rule of Origin.</p>
+          <p class="small">DGFT Minimum Export Price (MEP): US$ 1,400/t FOB (extended through 31 Dec 2026 via Notification No. 09/2026-27). Our CIF model clears this floor by over $900/t.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="panel" id="p-edge">
+      <h2>Step 2 · Prove India's edge (RCA, unit value &amp; rivals)</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>Revealed Comparative Advantage (RCA)</h3>
+          <p class="small">Trade Map 2025: India honey $228.95m ÷ India total $446.55bn = <strong>0.0513%</strong>; World honey $2,298.0m ÷ World total $24,166.4bn = <strong>0.0095%</strong>.</p>
+          <label class="f" for="shP">India's share of world honey exports (%)</label>
+          <div class="row">
+            <input type="range" id="shP" min="1" max="20" step="0.1">
+            <input type="number" id="shPn" min="1" max="20" step="0.1" aria-label="India share of world honey exports">
+          </div>
+          <label class="f" for="shW">India's share of all world merchandise exports (%)</label>
+          <div class="row">
+            <input type="range" id="shW" min="0.5" max="5" step="0.05">
+            <input type="number" id="shWn" min="0.5" max="5" step="0.05" aria-label="India share of all world exports">
+          </div>
+          <p style="margin-top:12px">RCA = <span id="rcaSum"></span> = <span class="out" id="rca"></span> <span id="rcaBand"></span></p>
+          <p class="small">RCA &gt; 1 signals comparative advantage; &gt; 4 is a strong export specialization.</p>
+        </div>
+
+        <div class="box leaf">
+          <h3>Price positioning vs world &amp; UK</h3>
+          <p>Your CIF export price: <span class="out" id="edgePrice">$2,485/t</span> vs. India's 2025 world export avg: <strong>$1,907/t</strong> (−33% below world import avg of <strong>$2,826/t</strong>).</p>
+          <p>UK 2025 avg import price: <strong>$2,210/t</strong> · India's 2025 avg to UK: <strong>$2,667/t</strong> (63 t).</p>
+          <div class="huge" id="prem">+12.4%</div>
+          <p id="premTxt">Your planned CIF price vs UK market average import unit value ($2,210/t).</p>
+          <p class="small">India sells cheap to the US ($1,905/t) because of bulk commoditization; Europe/UK pay higher unit values for traceable, antibiotic-free floral honey.</p>
+        </div>
+      </div>
+
+      <div class="box" style="margin-top:20px">
+        <h3>Top exporters &amp; rivals (Export Similarity Index — ESI)</h3>
+        <div class="cols" style="margin-top:10px">
+          <div>
+            <p><strong>Global Export Similarity (ESI):</strong> Across the 7 major importer markets supplied, India's top rivals by destination overlap are <strong>Brazil (0.87)</strong>, <strong>Argentina (0.77)</strong>, and <strong>Viet Nam (0.77)</strong> — all heavily reliant on the US (76–87% of their exports).</p>
+            <p><strong>Inside the UK target market:</strong> China leads UK imports (<strong>$45.3m, 34.8%</strong>), followed by <strong>New Zealand ($31.1m, 23.8%)</strong>, Mexico ($8.3m, 6.3%), Spain ($7.6m, 5.8%), and <strong>Argentina ($2.4m, 1.9%)</strong>. India sent only $250k (0.19%).</p>
+          </div>
+          <div class="scroll">
+            <table>
+              <tr><th>Top Global Exporters (2025)</th><th>Exports ($m)</th><th>World Share</th><th>ESI vs India</th></tr>
+              <tr><td>1. New Zealand</td><td>$280.9m</td><td>12.2%</td><td>0.49 (UK #2)</td></tr>
+              <tr><td>2. China</td><td>$259.7m</td><td>11.3%</td><td>UK #1 (34.8%)</td></tr>
+              <tr class="win"><td>3. India</td><td>$228.9m</td><td>10.0%</td><td>Baseline</td></tr>
+              <tr><td>4. Argentina</td><td>$207.7m</td><td>9.0%</td><td>0.77</td></tr>
+              <tr><td>5. Spain</td><td>$124.3m</td><td>5.4%</td><td>EU re-exporter</td></tr>
+              <tr><td>6. Brazil</td><td>$116.5m</td><td>5.1%</td><td>0.87</td></tr>
+              <tr><td>10. Viet Nam</td><td>$51.7m</td><td>2.2%</td><td>0.77</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="panel" id="p-markets">
+      <h2>Step 3 · Pick the market (Weighted Scorecard &amp; Robustness)</h2>
+      <p>Shortlist of the 5 largest importing markets in the Trade Map dataset (Saudi Arabia at $69.7m / 9.2% India share and UAE at $45.6m / 40.8% India share are excluded as smaller &amp; already penetrated). Scores follow fixed pre-set rules; your weights determine the winner.</p>
+      <div class="btns" id="presets"></div>
+      <div class="cols">
+        <div class="box" id="wts"></div>
+        <div class="box">
+          <h3 id="winTitle"></h3>
+          <div class="bars" id="bars"></div>
+          <p class="small">Weights automatically rescale to 100%. Base case: UK (3.55) beats US (3.10) and wins 3 of 4 strategy presets (Base, Margin-seeker, Risk-averse); US wins only when Size dominates (45%).</p>
+        </div>
+      </div>
+      <div class="box scroll" style="margin-top:20px">
+        <table id="ev"></table>
+        <p class="small" style="margin-top:8px">Scoring rubric: <strong>Size</strong> (&lt;$50m=1, 50–100=2, 100–200=3, 200–400=4, &gt;$400m=5) · <strong>Growth</strong> (&lt;−5%=1, −5 to −1=2, −1 to +1=3, +1 to +3=4, ≥+3%=5) · <strong>Price</strong> (&lt;$2,000=1, 2,000–2,500=2, 2,500–3,000=3, 3,000–3,500=4, ≥$3,500=5) · <strong>Headroom</strong> (≥20% saturated=1, &lt;0.1% unproven=2, 1–20%=3, 0.1–1% sweet spot=4) · <strong>Access</strong> (&gt;20% duty=1, 10–20%=2, low/volatile=3, 0% FTA=5).</p>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="panel" id="p-volume">
+      <h2>Step 4 · How much can we sell in Year 1?</h2>
+      <div class="cols">
+        <div class="box amber">
+          <h3>Bottom-up: what can we ship?</h3>
+          <label class="f" for="tpw">Tonnes shipped per week (t / week)</label>
+          <div class="row">
+            <input type="range" id="tpw" min="1" max="20" step="0.5">
+            <input type="number" id="tpwn" min="1" max="20" step="0.5" aria-label="Tonnes per week">
+          </div>
+          <label class="f" for="wks">Weeks of supply in Year 1</label>
+          <div class="row">
+            <input type="range" id="wks" min="4" max="52" step="1">
+            <input type="number" id="wksn" min="4" max="52" step="1" aria-label="Weeks of supply">
+          </div>
+          <label class="f" for="price">Export selling price, CIF target port ($ / tonne)</label>
+          <div class="row">
+            <input type="range" id="price" min="1600" max="4200" step="25">
+            <input type="number" id="pricen" min="1600" max="4200" step="25" aria-label="Selling price per tonne">
+          </div>
+          <p id="volSum" style="margin-top:10px"></p>
+          <div class="huge" id="rev"></div>
+          <p class="small" id="mepNote"></p>
+        </div>
+
+        <div class="box leaf">
+          <h3>Top-down: can the chosen market absorb it?</h3>
+          <p id="tdContext"></p>
+          <p>Your planned volume ÷ target market total imports =</p>
+          <div class="huge" id="share"></div>
+          <p id="shareTxt"></p>
+          <div class="meter" aria-hidden="true"><s id="shareBar"></s></div>
+          <p class="small" style="margin-top:10px">Benchmark for a new exporter: &lt; 0.1% is conservative, <strong>0.1%–0.5% is realistic</strong> (roughly 2× India's current 63 t in the UK), &gt; 1.0% requires multiple established packer contracts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="panel" id="p-money">
+      <h2>Step 5 · Unit economics, break-even &amp; stress test</h2>
+      <div class="cols">
+        <div class="box">
+          <h3>Variable cost per tonne ($/t) &amp; annual fixed costs</h3>
+          <div id="costs"></div>
+          <div class="rw" style="margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)">
+            <label for="fixed">Fixed costs ($ / year)</label>
+            <input type="range" id="fixed" min="10000" max="120000" step="1000">
+            <input type="number" id="fixedn" min="10000" max="120000" step="1000" aria-label="Annual fixed costs">
+          </div>
+          <p class="small" style="margin-top:6px">Base fixed overhead ($45,000): BRC/FSSC audits $8k · lab &amp; residue tests $7k · UK buyer visits &amp; samples $12k · label/compliance $5k · admin &amp; working-capital finance $13k.</p>
+        </div>
+
+        <div class="box leaf">
+          <h3>Contribution margin &amp; break-even</h3>
+          <p>CIF Price <span class="out" id="mPrice"></span> − Variable cost <span class="out" id="mCost"></span> =</p>
+          <div class="huge" id="margin"></div>
+          <p>Gross margin: <span class="out" id="mPct"></span> · Break-even = Fixed ÷ Margin = <span class="out" id="be"></span> (<span id="bePct"></span> of plan)</p>
+          <div class="meter" aria-hidden="true"><s id="beBar"></s></div>
+          <div class="box" style="margin-top:14px;padding:12px">
+            <div class="grid2">
+              <div class="kv"><span>Base Contribution</span><b id="baseContrib">$67.2k</b></div>
+              <div class="kv"><span>Base Year-1 Profit</span><b id="baseProf">$22.2k</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box scroll" style="margin-top:20px">
+        <h3>Stress test: 4 pessimistic scenarios</h3>
+        <table id="stress"></table>
+        <p class="small" style="margin-top:8px">Assumptions matching business deck: <strong>Freight ×2 (Cape detour)</strong> doubles sea freight (+cost of freight/t) and cuts shipped volume by 16.7% (100/120); <strong>Price −10%</strong> cuts CIF price by 10% across all tonnes; <strong>1 Lot Refused (20 t)</strong> diverts one 20 t container to secondary bulk resale at $1,900/t plus $5,000 extra lab testing; <strong>Worst Case</strong> combines all three shocks simultaneously.</p>
+      </div>
+    </section>
+
+    <!-- STEP 6 -->
+    <section class="panel" id="p-access">
+      <h2>Step 6 · Can we get in? (Tariffs, Remedies, NTMs &amp; Logistics)</h2>
+      <p>Select a market to inspect official MFN vs preferential tariffs for India &amp; key rivals, trade remedies, and Non-Tariff Measures (SPS, TBT, Licensing/Registration). Tick off your export readiness steps on the right.</p>
+      <div class="mk" id="mkBtns"></div>
+      <div class="cols" style="margin-top:16px">
+        <div class="box" id="accBox"></div>
+        <div class="box chk">
+          <h3>Export readiness checklist</h3>
+          <div id="chk"></div>
+          <p style="margin-top:10px">Readiness score: <span class="out" id="readyTxt"></span></p>
+          <div class="meter"><s id="readyBar"></s></div>
+        </div>
+      </div>
+
+      <div class="cols" style="margin-top:20px">
+        <div class="box amber">
+          <h3>Logistics route &amp; transit (India → UK)</h3>
+          <p><strong>Apiaries &amp; Processor</strong> → <strong>Nhava Sheva / Chennai</strong> → <strong>Suez or Cape of Good Hope (33–50 days)</strong> → <strong>Felixstowe / London Gateway</strong> → <strong>UK Packer</strong>.</p>
+          <p class="small">Cape detour adds 10–14 days and keeps freight 25–40% above baseline. Because natural honey is shelf-stable, transit delays tie up working capital rather than spoiling stock.</p>
+        </div>
+        <div class="box">
+          <h3>Mitigation &amp; Plan B</h3>
+          <ul>
+            <li><strong>Route &amp; freight:</strong> Quote CIF with a bunker/Red Sea surcharge clause; book Suez-routed sailings in full 20 t containers.</li>
+            <li><strong>Lot rejection:</strong> Pre-test every drum batch (antibiotics, C4 sugar/NMR authenticity, HMF, moisture ≤ 20%) before stuffing; hold a domestic/Middle East bulk fallback buyer.</li>
+            <li><strong>Single-market hedge:</strong> Plan B shifts up to 30% of volume to UAE/Saudi Arabia or established US channels if UK onboarding slips.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="band foot">
+  <div class="wrap small">
+    Sources: ITC Trade Map (HS 040900, 2025 export/import files &amp; global totals); UK Integrated Online Tariff (<code>trade-tariff.service.gov.uk/commodities/0409000090</code>); UK–India CETA schedule (Category A, effective 15 Jul 2026); UK Trade Remedies Service; GOV.UK Import Information Note BAL/2B &amp; GBHC450; The Honey (England) Regulations 2015; India DGFT Notification No. 09/2026-27 (MEP $1,400/t FOB); USITC HTS &amp; Japan Customs schedules. Verify live rates on MacMap before final buyer quotes.
+  </div>
+</footer>
+
+<script>
+{
+const DEF = {
+  shP: 10.0, shW: 1.85,
+  tpw: 5, wks: 24, price: 2485,
+  c: [1450, 120, 60, 70, 40, 170, 15],
+  fixed: 45000,
+  w: [25, 15, 15, 20, 25],
+  acc: "UK",
+  chk: {}
+};
+const STORAGE_KEY = "honey_export_v1";
+let S;
+try {
+  S = Object.assign(JSON.parse(JSON.stringify(DEF)), JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"));
+} catch (e) {
+  S = JSON.parse(JSON.stringify(DEF));
+}
+const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const nf = n => Math.round(n).toLocaleString("en-US");
+const usdf = n => (n < 0 ? "−$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US");
+const usdk = n => (n < 0 ? "−$" : "$") + (Math.abs(n) / 1000).toFixed(1) + "k";
+
+const COSTN = [
+  "Honey purchase (farm-gate)",
+  "Filtering, testing & processing",
+  "Epoxy-lined drums & packing",
+  "Inland haulage & port handling",
+  "Lot certification & pre-shipment lab",
+  "Ocean freight (FCL)",
+  "Marine & rejection insurance"
+];
+const COST_MAX = [2500, 500, 300, 300, 250, 600, 150];
+
+// Market evidence strictly from Trade Map 2025 files & official tariff schedules
+const MK = {
+  UK: { n: "United Kingdom", imp: 130.4, qty: 58975, g: 0.0, uv: 2210, share: 0.19, dutyTxt: "0% (CETA)", dutyScore: 5, line: "0409 00 00 90" },
+  US: { n: "United States", imp: 690.6, qty: 245979, g: -1.0, uv: 2807, share: 26.01, dutyTxt: "Volatile / AD", dutyScore: 3, line: "0409.00.00" },
+  DE: { n: "Germany", imp: 235.8, qty: 68151, g: -8.0, uv: 3460, share: 0.07, dutyTxt: "17.3% (MFN)", dutyScore: 2, line: "0409 00 00" },
+  JP: { n: "Japan", imp: 150.5, qty: 51644, g: -4.0, uv: 2914, share: 0.81, dutyTxt: "25.5% (WTO)", dutyScore: 1, line: "0409.00" },
+  FR: { n: "France", imp: 112.2, qty: 32247, g: -4.0, uv: 3479, share: 0.01, dutyTxt: "17.3% (MFN)", dutyScore: 2, line: "0409 00 00" }
+};
+
+function scoreMarket(k) {
+  const m = MK[k];
+  const sSize = m.imp < 50 ? 1 : m.imp < 100 ? 2 : m.imp < 200 ? 3 : m.imp <= 400 ? 4 : 5;
+  const sGrow = m.g < -5 ? 1 : m.g < -1 ? 2 : m.g < 1 ? 3 : m.g < 3 ? 4 : 5;
+  const sPrice = m.uv < 2000 ? 1 : m.uv < 2500 ? 2 : m.uv < 3000 ? 3 : m.uv < 3500 ? 4 : 5;
+  const sHead = m.share >= 20 ? 1 : m.share < 0.1 ? 2 : m.share >= 1 ? 3 : 4;
+  return [sSize, sGrow, sPrice, sHead, m.dutyScore];
+}
+
+const CRIT = ["Size (imports $m)", "5-yr growth (%/yr)", "Unit value ($/t)", "Headroom (India %)", "Access (duty)"];
+const PRE = {
+  "Base case": [25, 15, 15, 20, 25],
+  "Size-seeker": [45, 15, 10, 10, 20],
+  "Margin-seeker": [15, 10, 40, 15, 20],
+  "Risk-averse": [15, 15, 10, 15, 45]
+};
+
+const ACCESS = {
+  UK: {
+    badge: "0% Preferential · No Remedies",
+    badgeClass: "ok",
+    tariffs: [
+      { exp: "India (UK–India CETA, 15 Jul 2026)", mfn: "16.00%", pref: "0.00%", basis: "Category A (UK Trade Tariff); MacMap 2026 lags at 16% MFN" },
+      { exp: "New Zealand (UK #2 · 23.8% share)", mfn: "16.00%", pref: "0.00%", basis: "UK–NZ FTA (31 May 2023) & CPTPP (22 Jun 2026)" },
+      { exp: "China (UK #1 · 34.8% share)", mfn: "16.00%", pref: "16.00%", basis: "No FTA / not DCTS; pays MFN" },
+      { exp: "Argentina (Global ESI rival)", mfn: "16.00%", pref: "16.00%", basis: "No FTA / not DCTS; pays MFN" },
+      { exp: "Ukraine (1.3% UK share)", mfn: "16.00%", pref: "0.00%", basis: "UK–Ukraine FTA (10 May 2022)" }
+    ],
+    remedies: "None. Confirmed 0 active anti-dumping, countervailing, or safeguard measures in both MacMap and the official UK Trade Tariff / UK Trade Remedies Service.",
+    ntmCount: "58 import measures in official UK Trade Tariff (0409 00 00 90: tariff schedules, 0% VAT, Veterinary CHED-P & Organic controls). Note: MacMap shows 0 ('No data available' for UK 040900).",
+    ntms: [
+      "<strong>SPS (Residues &amp; Health):</strong> Country must hold an approved UK Residue Monitoring Plan (India is listed) covering antibiotics &amp; pesticides; consignments require official <strong>GB Health Certificate (GBHC450)</strong> and Border Control Post veterinary check (<strong>CHED-P / N853</strong>).",
+      "<strong>TBT (Composition &amp; Labelling — Honey (England) Regulations 2015):</strong> Moisture <strong>≤ 20%</strong> (heather/baker's ≤ 23%), <strong>HMF ≤ 40 mg/kg</strong> (≤ 80 mg/kg declared tropical origin), mandatory country-of-origin declaration &amp; blend disclosure.",
+      "<strong>Licensing / Registration:</strong> No import licence quota, but Indian processing plant must be <strong>EIC-registered</strong> for GB POAO export, exporter must meet <strong>DGFT MEP (≥ $1,400/t FOB, no blending)</strong>, and UK importer pre-notifies via <strong>IPAFFS</strong>."
+    ],
+    risk: "Primary border risks: incomplete GBHC450/IPAFFS paperwork or antibiotic/C4-sugar test failures at BCP; Cape/Red Sea freight volatility."
+  },
+  US: {
+    badge: "AD/CVD & Tariff Volatility",
+    badgeClass: "warn",
+    tariffs: [
+      { exp: "India", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "MFN + US AD cash deposit + surcharge risk" },
+      { exp: "Argentina (ESI rival)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
+      { exp: "Viet Nam (ESI rival)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
+      { exp: "China", mfn: "1.9¢/kg", pref: "+25% Sec 301 + AD", basis: "Heavy Section 301 + AD duties" }
+    ],
+    remedies: "Active US Commerce Department Antidumping (AD) orders on raw honey from India, Argentina, Brazil, Viet Nam, and China.",
+    ntmCount: "High regulatory & trade-remedy burden (USITC HTS 0409.00.00 + FDA + CBP).",
+    ntms: [
+      "<strong>SPS (FDA Food Safety):</strong> Mandatory FDA Prior Notice, Foreign Supplier Verification Program (FSVP), zero-tolerance antibiotic residues.",
+      "<strong>TBT (FDA Honey Labelling):</strong> Proper statement of identity, net weight, pure-honey purity (no undeclared corn/rice syrup).",
+      "<strong>Licensing / Registration:</strong> FDA food facility registration + CBP AD/CVD cash deposit bonding at entry."
+    ],
+    risk: "High concentration risk (78% of India's honey already goes to the US) plus active AD duties and 2025–26 tariff surcharge swings."
+  },
+  DE: {
+    badge: "17.3% EU CET · Strict NMR",
+    badgeClass: "warn",
+    tariffs: [
+      { exp: "India", mfn: "17.30%", pref: "17.30%", basis: "EU Common External Tariff (India–EU FTA not yet in force)" },
+      { exp: "Argentina", mfn: "17.30%", pref: "17.30%", basis: "MFN rate (Mercosur FTA pending)" },
+      { exp: "Ukraine", mfn: "17.30%", pref: "0% (TRQ)", basis: "EU–Ukraine DCFTA / tariff quota regime" }
+    ],
+    remedies: "None active in EU TARIC on HS 04090000.",
+    ntmCount: "EU TARIC 0409 00 00 + EU Honey Directive (2001/110/EC, amended 2024).",
+    ntms: [
+      "<strong>SPS (EU Residue Plan &amp; TRACES):</strong> Approved EU residue monitoring plan, official health certificate, and TRACES NT CHED-P border control.",
+      "<strong>TBT (EU Honey Directive 2024 revision):</strong> Moisture ≤ 20%, HMF ≤ 40 mg/kg, plus mandatory exact country-of-origin percentages for blends; German packers run strict NMR authenticity screening.",
+      "<strong>Licensing / Registration:</strong> EIC-listed EU-approved Indian establishment + DGFT no-blending &amp; MEP compliance."
+    ],
+    risk: "17.3% duty barrier puts India at a sharp disadvantage vs EU/Ukraine suppliers; Germany imports declined −8%/yr over 5 years."
+  },
+  JP: {
+    badge: "25.5% WTO Duty · Excluded",
+    badgeClass: "warn",
+    tariffs: [
+      { exp: "India", mfn: "25.50%", pref: "25.50%", basis: "WTO bound rate (0409.00 excluded from Japan–India EPA)" },
+      { exp: "New Zealand", mfn: "25.50%", pref: "0% (CPTPP)", basis: "Duty-free phase-out under CPTPP" },
+      { exp: "China (Top supplier)", mfn: "25.50%", pref: "25.50%", basis: "Pays WTO bound rate" }
+    ],
+    remedies: "None active on HS 040900.",
+    ntmCount: "Japan Customs 0409.00 + MHLW Food Sanitation Act controls.",
+    ntms: [
+      "<strong>SPS (MHLW Positive List):</strong> Strict MRLs on antibiotics, synthetic pyrethroids, and glyphosate; port sampling inspection.",
+      "<strong>TBT (Japan Fair Trade Council):</strong> Moisture, diastase, HMF limits, and Japanese-language retail/origin labelling.",
+      "<strong>Licensing / Registration:</strong> Mandatory Import Notification under Japan Food Sanitation Act prior to customs clearance."
+    ],
+    risk: "25.5% tariff wall locks out price-competitive bulk Indian honey compared to CPTPP partners."
+  },
+  FR: {
+    badge: "17.3% EU CET · High Scrutiny",
+    badgeClass: "warn",
+    tariffs: [
+      { exp: "India", mfn: "17.30%", pref: "17.30%", basis: "EU Common External Tariff (no FTA in force)" },
+      { exp: "Spain / EU partners", mfn: "17.30%", pref: "0.00%", basis: "EU Single Market free circulation" },
+      { exp: "Ukraine", mfn: "17.30%", pref: "0% (TRQ)", basis: "EU–Ukraine DCFTA / tariff quota regime" }
+    ],
+    remedies: "None active in EU TARIC on HS 04090000.",
+    ntmCount: "EU TARIC 0409 00 00 + DGCCRF authenticity enforcement.",
+    ntms: [
+      "<strong>SPS:</strong> Approved EU residue plan, official health certificate, and TRACES CHED-P inspection.",
+      "<strong>TBT:</strong> EU Honey Directive origin &amp; % blend rules + French DGCCRF pollen/floral-source verification.",
+      "<strong>Licensing / Registration:</strong> EIC-listed EU establishment + TRACES pre-notification."
+    ],
+    risk: "High 17.3% duty and negligible historical Indian presence (0.01% share)."
+  }
+};
+
+const CHK = [
+  "IEC, APEDA & EIC establishment registration (India)",
+  "DGFT MEP ($1,400/t FOB) & 100% Indian origin verified",
+  "UK buyer contract with CIF surcharge & CETA origin clause",
+  "Pre-shipment lab report (antibiotics, HMF, moisture ≤ 20%, NMR)",
+  "GB Health Certificate (GBHC450) issued by Indian authority",
+  "UK importer IPAFFS pre-notification (CHED-P / N853)",
+  "UK-compliant drum labels (origin, batch lot, net weight)",
+  "Suez FCL container booking & rejection insurance"
+];
+
+function bind(id, key) {
+  const a = $(id), b = $(id + "n");
+  const set = v => {
+    S[key] = +v;
+    a.value = S[key];
+    if (b) b.value = S[key];
+    render();
+  };
+  a.value = S[key];
+  if (b) b.value = S[key];
+  a.addEventListener("input", e => set(e.target.value));
+  if (b) b.addEventListener("change", e => {
+    let v = +e.target.value;
+    v = Math.min(+b.max, Math.max(+b.min, isNaN(v) ? +b.min : v));
+    set(v);
+  });
+}
+
+["shP", "shW", "tpw", "wks", "price", "fixed"].forEach(k => bind(k, k));
+
+$("costs").innerHTML = COSTN.map((n, i) => `
+  <div class="rw">
+    <label for="c${i}">${n}</label>
+    <input type="range" id="c${i}" min="0" max="${COST_MAX[i]}" step="5">
+    <input type="number" id="c${i}n" min="0" max="${COST_MAX[i]}" step="5" aria-label="${n}">
+  </div>`).join("");
+COSTN.forEach((n, i) => {
+  const a = $("c" + i), b = $("c" + i + "n");
+  const set = v => { S.c[i] = Math.max(0, +v || 0); a.value = S.c[i]; b.value = S.c[i]; render(); };
+  a.value = S.c[i]; b.value = S.c[i];
+  a.addEventListener("input", e => set(e.target.value));
+  b.addEventListener("change", e => set(e.target.value));
+});
+
+$("wts").innerHTML = "<h3>Your scorecard weights</h3>" + CRIT.map((n, i) => `
+  <div class="rw two">
+    <label for="w${i}">${n}</label>
+    <input type="range" id="w${i}" min="0" max="60" step="5">
+    <b class="out"><span id="w${i}v"></span>%</b>
+  </div>`).join("");
+CRIT.forEach((n, i) => {
+  const a = $("w" + i);
+  a.value = S.w[i];
+  a.addEventListener("input", e => { S.w[i] = +e.target.value; render(); });
+});
+
+$("presets").innerHTML = Object.keys(PRE).map(k => `<button type="button" data-p="${k}">${k}</button>`).join("");
+$("presets").addEventListener("click", e => {
+  const k = e.target.dataset.p;
+  if (!k) return;
+  S.w = PRE[k].slice();
+  CRIT.forEach((n, i) => $("w" + i).value = S.w[i]);
+  render();
+});
+
+$("mkBtns").innerHTML = Object.keys(MK).map(k => `<button type="button" data-m="${k}">${MK[k].n}</button>`).join("");
+$("mkBtns").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  S.acc = b.dataset.m;
+  render();
+});
+
+$("chk").innerHTML = CHK.map((c, i) => `<label><input type="checkbox" id="k${i}">${c}</label>`).join("");
+CHK.forEach((c, i) => {
+  const k = $("k" + i);
+  k.checked = !!S.chk[i];
+  k.addEventListener("change", () => { S.chk[i] = k.checked; render(); });
+});
+
+function calc() {
+  const rca = S.shP / (S.shW || 1);
+  const tw = S.w.reduce((a, b) => a + b, 0) || 1;
+  const res = Object.keys(MK).map(k => ({
+    k,
+    s: scoreMarket(k).reduce((a, v, i) => a + v * S.w[i] / tw, 0)
+  })).sort((a, b) => b.s - a.s);
+
+  const topK = res[0].k;
+  const topM = MK[topK];
+  const vol = S.tpw * S.wks;
+  const rev = vol * S.price;
+  const shareMkt = vol / topM.qty;
+  const cost = S.c.reduce((a, b) => a + b, 0);
+  const margin = S.price - cost;
+  const freight = S.c[5];
+  const lotSize = Math.min(20, vol * 0.25); // 1 container = 20 t (or proportional if small)
+  const keptVol = Math.max(0, vol - lotSize);
+  const bulkResalePrice = 1900;
+
+  // 5 scenarios aligned to Honey_Export_Business_Deck.pptx Slide 3
+  const fShockVol = Math.round(vol * (100 / 120) * 10) / 10;
+  const pShockPrice = S.price * 0.9;
+  const scenarios = [
+    {
+      n: "Base plan",
+      v: vol,
+      m: margin,
+      extraFix: 0,
+      p: vol * margin - S.fixed,
+      note: `${vol.toFixed(0)} t at base margin`
+    },
+    {
+      n: "Freight ×2 (Cape)",
+      v: fShockVol,
+      m: margin - freight,
+      extraFix: 0,
+      p: fShockVol * (margin - freight) - S.fixed,
+      note: `−16.7% vol, −$${freight}/t freight`
+    },
+    {
+      n: "Price −10%",
+      v: vol,
+      m: pShockPrice - cost,
+      extraFix: 0,
+      p: vol * (pShockPrice - cost) - S.fixed,
+      note: `CIF $${Math.round(pShockPrice).toLocaleString()}/t`
+    },
+    {
+      n: "1 lot refused (20 t)",
+      v: vol,
+      m: ((keptVol * margin + lotSize * (bulkResalePrice - cost)) / (vol || 1)),
+      extraFix: 5000,
+      p: keptVol * margin + lotSize * (bulkResalePrice - cost) - (S.fixed + 5000),
+      note: `20 t resold at $1,900 + $5k lab`
+    },
+    {
+      n: "Worst case (all 3)",
+      v: vol,
+      m: ((keptVol * (pShockPrice - cost - freight) + lotSize * (bulkResalePrice - cost - freight)) / (vol || 1)),
+      extraFix: 5000,
+      p: keptVol * (pShockPrice - cost - freight) + lotSize * (bulkResalePrice - cost - freight) - (S.fixed + 5000),
+      note: `Price −10%, Freight ×2, 20 t refused`
+    }
+  ];
+
+  const be = margin > 0 ? Math.ceil(S.fixed / margin) : Infinity;
+  const ready = Math.round(100 * CHK.filter((c, i) => S.chk[i]).length / CHK.length);
+
+  return { rca, res, topK, topM, vol, rev, shareMkt, cost, margin, scenarios, be, ready };
+}
+
+const rcaBand = r => r < 1 ? "no advantage" : r < 2 ? "weak" : r < 4 ? "medium" : "strong edge";
+
+function render() {
+  const R = calc();
+  const tw = S.w.reduce((a, b) => a + b, 0) || 1;
+
+  // Step 2
+  $("rcaSum").textContent = `${S.shP.toFixed(1)}% ÷ ${S.shW.toFixed(2)}%`;
+  $("rca").textContent = R.rca.toFixed(2);
+  $("rcaBand").textContent = "→ " + rcaBand(R.rca);
+
+  const ukDiff = (S.price / 2210 - 1) * 100;
+  $("edgePrice").textContent = usdf(S.price) + "/t";
+  $("prem").textContent = (ukDiff >= 0 ? "+" : "−") + Math.abs(ukDiff).toFixed(1) + "%";
+  $("prem").classList.toggle("bad", ukDiff < -15);
+  $("premTxt").textContent = `Your CIF price vs UK 2025 avg import price ($2,210/t). India's 2025 world export avg is $1,907/t (−33% below world import avg $2,826/t).`;
+
+  // Step 3
+  CRIT.forEach((n, i) => $("w" + i + "v").textContent = Math.round(S.w[i] / tw * 100));
+  [...$("presets").children].forEach(b => b.classList.toggle("on", PRE[b.dataset.p].join() === S.w.join()));
+  $("winTitle").textContent = `${R.topM.n} wins with ${R.res[0].s.toFixed(2)} / 5.00`;
+  $("bars").innerHTML = R.res.map((r, i) => `
+    <div class="${i ? "" : "w"}">
+      <span>${r.k}</span>
+      <s style="width:${(r.s / 5 * 100).toFixed(1)}%"></s>
+      <em>${r.s.toFixed(2)}</em>
+    </div>`).join("");
+
+  $("ev").innerHTML = `
+    <tr>
+      <th>Market</th><th>Imports $m</th><th>5-yr %/yr</th><th>Unit val $/t</th>
+      <th>India share</th><th>Duty (India)</th><th>Scores (S · G · P · H · A)</th><th>Total</th>
+    </tr>` +
+    R.res.map((r, i) => {
+      const m = MK[r.k], sc = scoreMarket(r.k);
+      return `<tr class="${i ? "" : "win"}">
+        <td>${m.n}</td>
+        <td>$${m.imp.toFixed(1)}m</td>
+        <td>${m.g > 0 ? "+" : ""}${m.g.toFixed(1)}%</td>
+        <td>$${nf(m.uv)}</td>
+        <td>${m.share.toFixed(2)}%</td>
+        <td>${m.dutyTxt}</td>
+        <td>${sc.join(" · ")}</td>
+        <td><b>${r.s.toFixed(2)}</b></td>
+      </tr>`;
+    }).join("");
+
+  // Step 4
+  const fcl = (R.vol / 20).toFixed(1);
+  $("volSum").textContent = `${S.tpw} t/wk × ${S.wks} wks = ${nf(R.vol)} t (${fcl} × 20t containers) × $${nf(S.price)}/t =`;
+  $("rev").textContent = usdf(R.rev);
+  const fobEst = S.price - S.c[5] - S.c[6];
+  $("mepNote").textContent = `Implied FOB price ≈ ${usdf(fobEst)}/t vs. India DGFT MEP floor of $1,400/t FOB ` + (fobEst >= 1400 ? "✓ Compliant" : "⚠ Below DGFT MEP!");
+
+  $("tdContext").innerHTML = `<strong>${R.topM.n}</strong> total honey imports: <strong>${nf(R.topM.qty)} t ($${R.topM.imp.toFixed(1)}m)</strong> · India's current share: <strong>${R.topM.share.toFixed(2)}%</strong>.`;
+  const shPct = R.shareMkt * 100;
+  $("share").textContent = shPct.toFixed(2) + "%";
+  $("shareTxt").textContent = `${nf(R.vol)} t out of ${nf(R.topM.qty)} t total ${R.topM.n} imports. ` +
+    (shPct < 0.08 ? "Conservative starter volume." : shPct <= 0.5 ? "Realistic Year-1 target for a new entrant." : shPct <= 1.2 ? "Ambitious: requires multiple packer contracts." : "Aggressive (>1.2%): verify supply & buyer pipeline.");
+  $("shareBar").style.width = Math.min(100, shPct / 1.0 * 100) + "%";
+
+  // Step 5
+  $("mPrice").textContent = usdf(S.price) + "/t";
+  $("mCost").textContent = usdf(R.cost) + "/t";
+  $("margin").textContent = usdf(R.margin) + " / t";
+  $("margin").classList.toggle("bad", R.margin <= 0);
+  const mPct = S.price > 0 ? (R.margin / S.price * 100) : 0;
+  $("mPct").textContent = mPct.toFixed(1) + "%";
+
+  $("be").textContent = isFinite(R.be) ? `${nf(R.be)} t (${Math.ceil(R.be / 20)} FCL)` : "Never (margin ≤ 0)";
+  const bePctNum = isFinite(R.be) && R.vol > 0 ? Math.round(R.be / R.vol * 100) : null;
+  $("bePct").textContent = bePctNum !== null ? bePctNum + "%" : "—";
+  $("beBar").style.width = bePctNum !== null ? Math.min(100, bePctNum) + "%" : "100%";
+
+  const baseC = R.vol * R.margin;
+  $("baseContrib").textContent = usdk(baseC);
+  $("baseProf").textContent = usdk(R.scenarios[0].p);
+  $("baseProf").style.color = R.scenarios[0].p < 0 ? "var(--red)" : "var(--leaf)";
+
+  $("stress").innerHTML = `
+    <tr><th>Line Item</th>${R.scenarios.map(s => `<th>${s.n}</th>`).join("")}</tr>
+    <tr><td>Volume sold (t)</td>${R.scenarios.map(s => `<td>${s.v.toFixed(0)} t</td>`).join("")}</tr>
+    <tr><td>Avg margin ($/t)</td>${R.scenarios.map(s => `<td>${usdf(s.m)}</td>`).join("")}</tr>
+    <tr><td>Contribution</td>${R.scenarios.map(s => `<td>${usdk(s.v * s.m)}</td>`).join("")}</tr>
+    <tr><td>Fixed + extra test</td>${R.scenarios.map(s => `<td>${usdk(S.fixed + s.extraFix)}</td>`).join("")}</tr>
+    <tr><td><b>Year-1 Profit</b></td>${R.scenarios.map(s => `<td style="color:${s.p < 0 ? "var(--red)" : "var(--leaf)"}"><b>${usdk(s.p)}</b></td>`).join("")}</tr>
+    <tr><td class="small">Driver</td>${R.scenarios.map(s => `<td class="small">${s.note}</td>`).join("")}</tr>`;
+
+  // Step 6
+  [...$("mkBtns").children].forEach(b => b.classList.toggle("on", b.dataset.m === S.acc));
+  const a = ACCESS[S.acc];
+  $("accBox").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <h3>${MK[S.acc].n} · HS ${MK[S.acc].line}</h3>
+      <span class="pill ${a.badgeClass}">${a.badge}</span>
+    </div>
+    <div class="scroll">
+      <table style="margin-bottom:10px">
+        <tr><th>Exporter</th><th>MFN</th><th>Applied / Pref</th><th class="wraptxt">Basis</th></tr>
+        ${a.tariffs.map((t, idx) => `<tr class="${idx === 0 ? "win" : ""}"><td>${t.exp}</td><td>${t.mfn}</td><td><b>${t.pref}</b></td><td class="wraptxt">${t.basis}</td></tr>`).join("")}
+      </table>
+    </div>
+    <p><strong>Trade remedies:</strong> ${a.remedies}</p>
+    <p><strong>NTM count &amp; scope:</strong> ${a.ntmCount}</p>
+    <ul>${a.ntms.map(x => `<li>${x}</li>`).join("")}</ul>
+    <p class="box ${S.acc === "UK" ? "amber" : "red"}" style="margin:8px 0 0">${a.risk}</p>`;
+
+  $("readyTxt").textContent = R.ready + "%";
+  $("readyBar").style.width = R.ready + "%";
+
+  // Live Hero Summary Label
+  $("lTariffLine").textContent = R.topM.line;
+  $("lMkt").textContent = R.topM.n;
+  $("lEdge").textContent = `${R.rca.toFixed(1)} · ${ukDiff >= 0 ? "+" : "−"}${Math.abs(ukDiff).toFixed(0)}% vs UK`;
+  $("lVol").textContent = `${nf(R.vol)} t (${fcl} FCL)`;
+  $("lRev").textContent = usdf(R.rev);
+  $("lProf").textContent = usdk(R.scenarios[0].p);
+  $("lProf").classList.toggle("bad", R.scenarios[0].p < 0);
+  $("lBe").textContent = isFinite(R.be) ? `${nf(R.be)} t (${bePctNum}%)` : "Never";
+  const worst = Math.min(...R.scenarios.map(s => s.p));
+  $("lWorst").textContent = usdk(worst);
+  $("lWorst").classList.toggle("bad", worst < 0);
+  $("lReady").textContent = R.ready + "%";
+
+  const L = $("label");
+  L.classList.add("pop");
+  clearTimeout(L._t);
+  L._t = setTimeout(() => L.classList.remove("pop"), 220);
+  save();
+}
+
+function show() {
+  let t = (location.hash || "#product").slice(1);
+  if (!$("p-" + t)) t = "product";
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("on", p.id === "p-" + t));
+  document.querySelectorAll(".tabs a").forEach(a => {
+    if (a.dataset.t === t) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+}
+window.addEventListener("hashchange", show);
+
+$("reset").addEventListener("click", () => {
+  S = JSON.parse(JSON.stringify(DEF));
+  try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+  ["shP", "shW", "tpw", "wks", "price", "fixed"].forEach(k => {
+    $(k).value = S[k];
+    $(k + "n").value = S[k];
+  });
+  S.c.forEach((v, i) => { $("c" + i).value = v; $("c" + i + "n").value = v; });
+  S.w.forEach((v, i) => $("w" + i).value = v);
+  CHK.forEach((c, i) => $("k" + i).checked = false);
+  render();
+});
+
+show();
+render();
+}
+</script>
+</body>
+</html>
