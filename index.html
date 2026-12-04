@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Natural Honey (HS 040900) — India Export Business Model</title>
+<title>Natural Honey (HS 040900) — India → UAE Export Business Model</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -73,7 +73,6 @@ li { margin-bottom: 4px; }
 }
 .hero p.lead { font-size: 17px; max-width: 36em; margin-top: 10px; }
 
-/* Live Export Drum Label Summary Card */
 .label {
   background: var(--card);
   color: var(--ink);
@@ -125,7 +124,6 @@ li { margin-bottom: 4px; }
 .kv b.big { font-size: clamp(24px, 3.4vw, 30px); color: var(--leaf); }
 .kv b.bad { color: var(--red); }
 
-/* Tabs */
 .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
 .tabs a {
   display: flex;
@@ -168,7 +166,6 @@ li { margin-bottom: 4px; }
 .panel { display: none; }
 .panel.on { display: block; }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
-.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .box {
   background: var(--card);
   border: 1.5px solid var(--line);
@@ -179,7 +176,6 @@ li { margin-bottom: 4px; }
 .box.leaf { background: var(--leafbg); }
 .box.red { background: var(--redbg); }
 
-/* Step 1 HS ladder */
 .ladder div {
   border-radius: 11px;
   padding: 11px 14px;
@@ -193,7 +189,6 @@ li { margin-bottom: 4px; }
 .ladder div:nth-child(5) { margin-left: 16%; background: var(--ink); color: var(--bg); }
 .ladder b { font-family: "Bricolage Grotesque", sans-serif; font-size: 18px; margin-right: 8px; }
 
-/* Controls */
 label.f { display: block; margin: 10px 0 3px; font-weight: 600; font-size: 14.5px; }
 .row { display: flex; align-items: center; gap: 12px; }
 input[type="range"] { flex: 1; accent-color: var(--leaf); height: 38px; cursor: pointer; }
@@ -234,7 +229,6 @@ button {
 button.on, button:hover { background: var(--ink); color: var(--bg); }
 .btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
 
-/* Tables & Bars */
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
 th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
@@ -245,7 +239,7 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
 
 .bars div {
   display: grid;
-  grid-template-columns: 5.8em minmax(0, 1fr) 3.4em;
+  grid-template-columns: 6.4em minmax(0, 1fr) 3.4em;
   gap: 10px;
   align-items: center;
   margin: 8px 0;
@@ -313,7 +307,7 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
 .foot { border-top: 1.5px solid var(--line); }
 
 @media (max-width: 860px) {
-  .hero, .cols, .cols3 { grid-template-columns: minmax(0, 1fr); }
+  .hero, .cols { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
   .rw, .rw.two { grid-template-columns: minmax(0, 1fr) 5.8em; }
@@ -336,9 +330,9 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
   <div class="wrap hero">
     <div>
       <span class="eyebrow">Trade Analytics · Export Business Model</span>
-      <h1>Indian Natural Honey: an export plan you can play with</h1>
-      <p class="lead">Interactive six-step prototype for HS 040900 (Natural Honey). Adjust scorecard weights, weekly shipments, CIF price, unit costs, or fixed overhead and watch the live export label recalculate.</p>
-      <p class="small">Market evidence: ITC Trade Map (2025), UK Integrated Online Tariff (<code>0409 00 00 90</code>), UK–India CETA (15 Jul 2026), GOV.UK GBHC450 &amp; Honey Regulations 2015, DGFT Notification 09/2026-27.</p>
+      <h1>Indian Natural Honey: an export plan for the UAE</h1>
+      <p class="lead">Interactive six-step prototype for HS 040900 (Natural Honey), targeting the UAE market under the 0% India–UAE CEPA. Change scorecard weights, weekly volume, CIF price, unit costs, or fixed overhead and watch the shipment label update live.</p>
+      <p class="small">Market evidence: ITC Trade Map (HS 040900, 2025), GCC Common Customs Tariff (5% MFN), India–UAE CEPA Annex 2B (0% Category A), MoIAT/GSO 147, MOCCAE ZAD, Dubai Municipality FIRS, and DGFT Notification 09/2026-27.</p>
       <div class="btns">
         <button type="button" id="reset">Reset to base plan</button>
       </div>
@@ -349,18 +343,18 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
         <div>
           <div class="small">Export Shipment Label · Year 1 Plan</div>
           <div class="brand">Indian Natural Honey (Bulk Drums)</div>
-          <div class="small">HS 0409.00 · UK <span id="lTariffLine">0409 00 00 90</span> · India 0409.00.00</div>
+          <div class="small">HS 0409.00 · GCC/UAE <span id="lTariffLine">0409 00 00</span> · India 0409.00.00</div>
         </div>
-        <div class="stamp">100%<br>Indian<br>Origin<br>No Blend</div>
+        <div class="stamp">100%<br>Indian<br>Origin<br>CEPA 0%</div>
       </div>
       <div class="grid2">
-        <div class="kv"><span>Chosen first market</span><b id="lMkt">United Kingdom</b></div>
-        <div class="kv"><span>Edge (RCA · Price vs World)</span><b id="lEdge">5.4 · −33%</b></div>
+        <div class="kv"><span>Chosen first market</span><b id="lMkt">UAE</b></div>
+        <div class="kv"><span>Edge (RCA · Price vs UAE avg)</span><b id="lEdge">5.4 · −12%</b></div>
         <div class="kv"><span>Year-1 volume</span><b id="lVol">120 t (6 FCL)</b></div>
-        <div class="kv"><span>Export revenue</span><b id="lRev">$298,200</b></div>
-        <div class="kv"><span>Profit (base case)</span><b class="big" id="lProf">$22.2k</b></div>
-        <div class="kv"><span>Break-even volume</span><b id="lBe">81 t (68%)</b></div>
-        <div class="kv"><span>Worst-case profit</span><b class="bad" id="lWorst">−$39.8k</b></div>
+        <div class="kv"><span>Export revenue</span><b id="lRev">$306,000</b></div>
+        <div class="kv"><span>Profit (base case)</span><b class="big" id="lProf">$23.6k</b></div>
+        <div class="kv"><span>Break-even volume</span><b id="lBe">80 t (67%)</b></div>
+        <div class="kv"><span>Worst-case profit</span><b class="bad" id="lWorst">−$43.9k</b></div>
         <div class="kv"><span>Border readiness</span><b id="lReady">0%</b></div>
       </div>
     </div>
@@ -393,14 +387,14 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
           <div><b>04</b>Dairy produce; birds' eggs; natural honey · Chapter</div>
           <div><b>0409</b>Natural honey · Heading</div>
           <div><b>0409.00</b>Natural honey · 6-digit global standard (Trade Map, MacMap)</div>
-          <div><b>0409 00 00 90</b>Other natural honey (excl. Mānuka) · UK 10-digit line</div>
+          <div><b>0409 00 00</b>Natural honey · GCC / UAE Unified Customs Tariff</div>
           <div><b>04090000</b>Natural honey · India ITC-HS 8-digit (wholly Indian origin)</div>
         </div>
         <div class="box amber">
           <h3>What exactly are we exporting?</h3>
-          <p><strong>100% Indian-origin natural honey</strong> (e.g., wildflower / multi-floral / mustard / eucalyptus), filtered and moisture-standardized, shipped in food-grade <strong>290–300 kg epoxy-lined steel drums</strong> (approx. 20 tonnes per 20-ft FCL container) to UK packers and industrial food brands.</p>
-          <p><strong>Regulatory rule on origin:</strong> India's DGFT export policy requires natural honey under ITC-HS <code>04090000</code> to be <em>wholly obtained of Indian origin with no blending of foreign honey</em>, which aligns directly with the UK–India CETA wholly-obtained Rule of Origin.</p>
-          <p class="small">DGFT Minimum Export Price (MEP): US$ 1,400/t FOB (extended through 31 Dec 2026 via Notification No. 09/2026-27). Our CIF model clears this floor by over $900/t.</p>
+          <p><strong>100% Indian-origin natural honey</strong> (filtered multi-floral / wildflower / mustard honey, moisture ≤ 20%, HMF ≤ 40 mg/kg), packed in food-grade <strong>290–300 kg epoxy-lined steel drums</strong> (20 tonnes per 20-ft FCL container) for UAE packers, bottlers, and GCC re-export processors.</p>
+          <p><strong>Origin &amp; quality positioning:</strong> India's DGFT export policy requires natural honey under ITC-HS <code>04090000</code> to be <em>wholly Indian origin with no blending</em>, qualifying directly for 0% preferential duty under India–UAE CEPA Rules of Origin.</p>
+          <p class="small">DGFT Minimum Export Price (MEP): US$ 1,400/t FOB (extended through 31 Dec 2026 via Notification No. 09/2026-27). Our UAE CIF plan ($2,550/t) clears this floor by ~$1,040/t.</p>
         </div>
       </div>
     </section>
@@ -427,12 +421,12 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
         </div>
 
         <div class="box leaf">
-          <h3>Price positioning vs world &amp; UK</h3>
-          <p>Your CIF export price: <span class="out" id="edgePrice">$2,485/t</span> vs. India's 2025 world export avg: <strong>$1,907/t</strong> (−33% below world import avg of <strong>$2,826/t</strong>).</p>
-          <p>UK 2025 avg import price: <strong>$2,210/t</strong> · India's 2025 avg to UK: <strong>$2,667/t</strong> (63 t).</p>
-          <div class="huge" id="prem">+12.4%</div>
-          <p id="premTxt">Your planned CIF price vs UK market average import unit value ($2,210/t).</p>
-          <p class="small">India sells cheap to the US ($1,905/t) because of bulk commoditization; Europe/UK pay higher unit values for traceable, antibiotic-free floral honey.</p>
+          <h3>Price positioning vs world &amp; UAE</h3>
+          <p>Your CIF Jebel Ali price: <span class="out" id="edgePrice">$2,550/t</span> vs. India's 2025 world export avg: <strong>$1,907/t</strong> (−33% below world import avg of <strong>$2,826/t</strong>).</p>
+          <p>UAE 2025 avg import price: <strong>$2,894/t</strong> · India's 2025 avg to UAE: <strong>$1,779/t</strong> (10,457 t, $18.6m).</p>
+          <div class="huge" id="prem">−11.9%</div>
+          <p id="premTxt"></p>
+          <p class="small">India already supplies 40.8% of UAE imports, but mostly at discounted bulk prices ($1,779/t). Lab-certified GSO 147 honey captures higher margin while staying under UAE's $2,894/t average.</p>
         </div>
       </div>
 
@@ -440,19 +434,19 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
         <h3>Top exporters &amp; rivals (Export Similarity Index — ESI)</h3>
         <div class="cols" style="margin-top:10px">
           <div>
-            <p><strong>Global Export Similarity (ESI):</strong> Across the 7 major importer markets supplied, India's top rivals by destination overlap are <strong>Brazil (0.87)</strong>, <strong>Argentina (0.77)</strong>, and <strong>Viet Nam (0.77)</strong> — all heavily reliant on the US (76–87% of their exports).</p>
-            <p><strong>Inside the UK target market:</strong> China leads UK imports (<strong>$45.3m, 34.8%</strong>), followed by <strong>New Zealand ($31.1m, 23.8%)</strong>, Mexico ($8.3m, 6.3%), Spain ($7.6m, 5.8%), and <strong>Argentina ($2.4m, 1.9%)</strong>. India sent only $250k (0.19%).</p>
+            <p><strong>Global Export Similarity (ESI):</strong> Across the 7 major importer files supplied, India's top-3 rivals by destination overlap are <strong>Brazil (0.87)</strong>, <strong>Argentina (0.77)</strong>, and <strong>Viet Nam (0.77)</strong> — all heavily exposed to the US (76–87% of their exports).</p>
+            <p><strong>Inside the UAE market ($45.6m in 2025):</strong> India is #1 (<strong>$18.6m, 40.8%</strong>), ahead of Saudi Arabia ($6.2m, 13.5%), Germany ($3.6m, 8.0%), <strong>New Zealand ($3.1m, 6.8%)</strong>, <strong>China ($2.6m, 5.7%)</strong>, Australia ($1.9m, 4.1%), and <strong>Viet Nam ($1.6m, 3.5%)</strong>.</p>
           </div>
           <div class="scroll">
             <table>
               <tr><th>Top Global Exporters (2025)</th><th>Exports ($m)</th><th>World Share</th><th>ESI vs India</th></tr>
-              <tr><td>1. New Zealand</td><td>$280.9m</td><td>12.2%</td><td>0.49 (UK #2)</td></tr>
-              <tr><td>2. China</td><td>$259.7m</td><td>11.3%</td><td>UK #1 (34.8%)</td></tr>
-              <tr class="win"><td>3. India</td><td>$228.9m</td><td>10.0%</td><td>Baseline</td></tr>
-              <tr><td>4. Argentina</td><td>$207.7m</td><td>9.0%</td><td>0.77</td></tr>
+              <tr><td>1. New Zealand</td><td>$280.9m</td><td>12.2%</td><td>0.49 (UAE #4)</td></tr>
+              <tr><td>2. China</td><td>$259.7m</td><td>11.3%</td><td>UAE #5 (5.7%)</td></tr>
+              <tr class="win"><td>3. India</td><td>$228.9m</td><td>10.0%</td><td>Baseline (UAE #1)</td></tr>
+              <tr><td>4. Argentina</td><td>$207.7m</td><td>9.0%</td><td>0.77 (Global rival)</td></tr>
               <tr><td>5. Spain</td><td>$124.3m</td><td>5.4%</td><td>EU re-exporter</td></tr>
-              <tr><td>6. Brazil</td><td>$116.5m</td><td>5.1%</td><td>0.87</td></tr>
-              <tr><td>10. Viet Nam</td><td>$51.7m</td><td>2.2%</td><td>0.77</td></tr>
+              <tr><td>6. Brazil</td><td>$116.5m</td><td>5.1%</td><td>0.87 (Global rival)</td></tr>
+              <tr><td>10. Viet Nam</td><td>$51.7m</td><td>2.2%</td><td>0.77 (UAE #7)</td></tr>
             </table>
           </div>
         </div>
@@ -462,19 +456,19 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
     <!-- STEP 3 -->
     <section class="panel" id="p-markets">
       <h2>Step 3 · Pick the market (Weighted Scorecard &amp; Robustness)</h2>
-      <p>Shortlist of the 5 largest importing markets in the Trade Map dataset (Saudi Arabia at $69.7m / 9.2% India share and UAE at $45.6m / 40.8% India share are excluded as smaller &amp; already penetrated). Scores follow fixed pre-set rules; your weights determine the winner.</p>
+      <p>Shortlist of 5 importing markets from your Trade Map files spanning Gulf growth hubs (UAE, Saudi Arabia), the #1 global market (US), Europe's largest buyer (Germany), and Asia's top buyer (Japan). Scores follow fixed pre-set rules; your weights determine the winner.</p>
       <div class="btns" id="presets"></div>
       <div class="cols">
         <div class="box" id="wts"></div>
         <div class="box">
           <h3 id="winTitle"></h3>
           <div class="bars" id="bars"></div>
-          <p class="small">Weights automatically rescale to 100%. Base case: UK (3.55) beats US (3.10) and wins 3 of 4 strategy presets (Base, Margin-seeker, Risk-averse); US wins only when Size dominates (45%).</p>
+          <p class="small">Weights rescale automatically to 100%. Base case: UAE (3.80) beats US (3.15) and Saudi Arabia (3.00), winning 3 of 4 weight presets (Base, Growth &amp; Access, Price-seeker). US wins only if Size dominates (45%).</p>
         </div>
       </div>
       <div class="box scroll" style="margin-top:20px">
         <table id="ev"></table>
-        <p class="small" style="margin-top:8px">Scoring rubric: <strong>Size</strong> (&lt;$50m=1, 50–100=2, 100–200=3, 200–400=4, &gt;$400m=5) · <strong>Growth</strong> (&lt;−5%=1, −5 to −1=2, −1 to +1=3, +1 to +3=4, ≥+3%=5) · <strong>Price</strong> (&lt;$2,000=1, 2,000–2,500=2, 2,500–3,000=3, 3,000–3,500=4, ≥$3,500=5) · <strong>Headroom</strong> (≥20% saturated=1, &lt;0.1% unproven=2, 1–20%=3, 0.1–1% sweet spot=4) · <strong>Access</strong> (&gt;20% duty=1, 10–20%=2, low/volatile=3, 0% FTA=5).</p>
+        <p class="small" style="margin-top:8px">Scoring rubric: <strong>Size</strong> (&lt;$40m=1, 40–100=2, 100–200=3, 200–400=4, &gt;$400m=5) · <strong>Growth</strong> (&lt;−5%=1, −5 to −1=2, −1 to +1=3, +1 to +3=4, ≥+3%=5) · <strong>Price</strong> (&lt;$2,000=1, 2,000–2,500=2, 2,500–3,000=3, 3,000–3,500=4, ≥$3,500=5) · <strong>Channel fit / share</strong> (&lt;0.5% unproven=2, 0.5–5% emerging=4, 5–15% balanced=5, &gt;15% anchored/hub=3) · <strong>Access</strong> (&gt;20% duty=1, 10–20% or AD volatile=2, 5% MFN=4, 0% CEPA=5).</p>
       </div>
     </section>
 
@@ -511,7 +505,7 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
           <div class="huge" id="share"></div>
           <p id="shareTxt"></p>
           <div class="meter" aria-hidden="true"><s id="shareBar"></s></div>
-          <p class="small" style="margin-top:10px">Benchmark for a new exporter: &lt; 0.1% is conservative, <strong>0.1%–0.5% is realistic</strong> (roughly 2× India's current 63 t in the UK), &gt; 1.0% requires multiple established packer contracts.</p>
+          <p class="small" style="margin-top:10px">Benchmark for a new entrant: &lt; 0.3% is conservative, <strong>0.3%–1.5% is realistic</strong> (only ~1.1% of India's 10,457 t UAE flow), &gt; 2.5% requires multi-packer contracts.</p>
         </div>
       </div>
     </section>
@@ -528,7 +522,7 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
             <input type="range" id="fixed" min="10000" max="120000" step="1000">
             <input type="number" id="fixedn" min="10000" max="120000" step="1000" aria-label="Annual fixed costs">
           </div>
-          <p class="small" style="margin-top:6px">Base fixed overhead ($45,000): BRC/FSSC audits $8k · lab &amp; residue tests $7k · UK buyer visits &amp; samples $12k · label/compliance $5k · admin &amp; working-capital finance $13k.</p>
+          <p class="small" style="margin-top:6px">Base fixed overhead ($46,000): HACCP/ISO 22000 &amp; ECAS conformity $10k · MOCCAE ZAD &amp; Dubai FIRS setup $6k · ISO 17025 lab panels $8k · Dubai buyer visits &amp; Halal cert $11k · Arabic/English compliance &amp; finance $11k.</p>
         </div>
 
         <div class="box leaf">
@@ -539,8 +533,8 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
           <div class="meter" aria-hidden="true"><s id="beBar"></s></div>
           <div class="box" style="margin-top:14px;padding:12px">
             <div class="grid2">
-              <div class="kv"><span>Base Contribution</span><b id="baseContrib">$67.2k</b></div>
-              <div class="kv"><span>Base Year-1 Profit</span><b id="baseProf">$22.2k</b></div>
+              <div class="kv"><span>Base Contribution</span><b id="baseContrib">$69.6k</b></div>
+              <div class="kv"><span>Base Year-1 Profit</span><b id="baseProf">$23.6k</b></div>
             </div>
           </div>
         </div>
@@ -549,19 +543,19 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
       <div class="box scroll" style="margin-top:20px">
         <h3>Stress test: 4 pessimistic scenarios</h3>
         <table id="stress"></table>
-        <p class="small" style="margin-top:8px">Assumptions matching business deck: <strong>Freight ×2 (Cape detour)</strong> doubles sea freight (+cost of freight/t) and cuts shipped volume by 16.7% (100/120); <strong>Price −10%</strong> cuts CIF price by 10% across all tonnes; <strong>1 Lot Refused (20 t)</strong> diverts one 20 t container to secondary bulk resale at $1,900/t plus $5,000 extra lab testing; <strong>Worst Case</strong> combines all three shocks simultaneously.</p>
+        <p class="small" style="margin-top:8px">Assumptions: <strong>Hormuz freight shock (+$200/t = +$4,000/FCL)</strong> raises ocean freight by $200/t and trims shipped volume by 16.7% (100/120); <strong>Price −10%</strong> cuts CIF price by 10%; <strong>1 Lot Refused at Jebel Ali (20 t)</strong> diverts one container to domestic bulk resale at $1,900/t plus $5,000 re-testing/demurrage; <strong>Worst Case</strong> combines all three shocks simultaneously.</p>
       </div>
     </section>
 
     <!-- STEP 6 -->
     <section class="panel" id="p-access">
       <h2>Step 6 · Can we get in? (Tariffs, Remedies, NTMs &amp; Logistics)</h2>
-      <p>Select a market to inspect official MFN vs preferential tariffs for India &amp; key rivals, trade remedies, and Non-Tariff Measures (SPS, TBT, Licensing/Registration). Tick off your export readiness steps on the right.</p>
+      <p>Select a market to inspect MFN vs. preferential tariffs for India &amp; key rivals, trade remedies, and Non-Tariff Measures across SPS, TBT, and Licensing/Registration. Tick off your UAE export readiness steps on the right.</p>
       <div class="mk" id="mkBtns"></div>
       <div class="cols" style="margin-top:16px">
         <div class="box" id="accBox"></div>
         <div class="box chk">
-          <h3>Export readiness checklist</h3>
+          <h3>UAE export readiness checklist</h3>
           <div id="chk"></div>
           <p style="margin-top:10px">Readiness score: <span class="out" id="readyTxt"></span></p>
           <div class="meter"><s id="readyBar"></s></div>
@@ -570,16 +564,16 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
 
       <div class="cols" style="margin-top:20px">
         <div class="box amber">
-          <h3>Logistics route &amp; transit (India → UK)</h3>
-          <p><strong>Apiaries &amp; Processor</strong> → <strong>Nhava Sheva / Chennai</strong> → <strong>Suez or Cape of Good Hope (33–50 days)</strong> → <strong>Felixstowe / London Gateway</strong> → <strong>UK Packer</strong>.</p>
-          <p class="small">Cape detour adds 10–14 days and keeps freight 25–40% above baseline. Because natural honey is shelf-stable, transit delays tie up working capital rather than spoiling stock.</p>
+          <h3>Logistics route &amp; transit (India → UAE)</h3>
+          <p><strong>Apiaries &amp; Processor</strong> → <strong>Nhava Sheva / Mundra</strong> → <strong>Arabian Sea / Strait of Hormuz (3–5 days)</strong> → <strong>Jebel Ali Port (Dubai)</strong> → <strong>UAE Packer / Re-exporter</strong>.</p>
+          <p class="small">Short 3–5 day sailing cuts working capital tie-up vs. 33–50 days to Europe/US, though Gulf corridor war-risk/Hormuz surcharges can spike up to +$4,000 per 20-ft container (+$200/t) during regional tensions.</p>
         </div>
         <div class="box">
           <h3>Mitigation &amp; Plan B</h3>
           <ul>
-            <li><strong>Route &amp; freight:</strong> Quote CIF with a bunker/Red Sea surcharge clause; book Suez-routed sailings in full 20 t containers.</li>
-            <li><strong>Lot rejection:</strong> Pre-test every drum batch (antibiotics, C4 sugar/NMR authenticity, HMF, moisture ≤ 20%) before stuffing; hold a domestic/Middle East bulk fallback buyer.</li>
-            <li><strong>Single-market hedge:</strong> Plan B shifts up to 30% of volume to UAE/Saudi Arabia or established US channels if UK onboarding slips.</li>
+            <li><strong>Hormuz freight spike:</strong> Contract CIF with a Gulf bunker/war-risk surcharge pass-through clause; book Mundra/Nhava Sheva weekly feeders in full 20 t containers.</li>
+            <li><strong>Port rejection / GSO 147:</strong> Pre-test every batch at an ISO 17025 lab (HMF ≤ 40 mg/kg, moisture ≤ 20%, C4/NMR sugar purity, zero antibiotics) before stuffing.</li>
+            <li><strong>Market hedge (Plan B):</strong> Re-route up to 30% of volume to Saudi Arabia ($69.7m market, $3,362/t unit value) or UK (0% CETA duty, 58,975 t market).</li>
           </ul>
         </div>
       </div>
@@ -589,7 +583,7 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
 
 <footer class="band foot">
   <div class="wrap small">
-    Sources: ITC Trade Map (HS 040900, 2025 export/import files &amp; global totals); UK Integrated Online Tariff (<code>trade-tariff.service.gov.uk/commodities/0409000090</code>); UK–India CETA schedule (Category A, effective 15 Jul 2026); UK Trade Remedies Service; GOV.UK Import Information Note BAL/2B &amp; GBHC450; The Honey (England) Regulations 2015; India DGFT Notification No. 09/2026-27 (MEP $1,400/t FOB); USITC HTS &amp; Japan Customs schedules. Verify live rates on MacMap before final buyer quotes.
+    Sources: ITC Trade Map (HS 040900, 2025 export/import files &amp; global totals); GCC Common Customs Tariff &amp; Dubai Customs (0409 00 00, 5% MFN); India–UAE CEPA Annex 2B (Category A, 0% from 1 May 2022); NZ–UAE CEPA (28 Aug 2025) &amp; UAE–Vietnam CEPA (3 Feb 2026); GCC TSAIP Trade Remedies framework; UAE Cabinet Resolution No. 49/2016 (MoIAT ECAS), GSO 147 &amp; GSO 9, MOCCAE ZAD &amp; Dubai Municipality FIRS; India DGFT Notification No. 09/2026-27 (MEP $1,400/t FOB).
   </div>
 </footer>
 
@@ -597,14 +591,14 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
 {
 const DEF = {
   shP: 10.0, shW: 1.85,
-  tpw: 5, wks: 24, price: 2485,
-  c: [1450, 120, 60, 70, 40, 170, 15],
-  fixed: 45000,
-  w: [25, 15, 15, 20, 25],
-  acc: "UK",
+  tpw: 5, wks: 24, price: 2550,
+  c: [1550, 130, 60, 65, 55, 95, 15],
+  fixed: 46000,
+  w: [20, 25, 15, 15, 25],
+  acc: "AE",
   chk: {}
 };
-const STORAGE_KEY = "honey_export_v1";
+const STORAGE_KEY = "honey_export_uae_v1";
 let S;
 try {
   S = Object.assign(JSON.parse(JSON.stringify(DEF)), JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"));
@@ -619,141 +613,141 @@ const usdk = n => (n < 0 ? "−$" : "$") + (Math.abs(n) / 1000).toFixed(1) + "k"
 
 const COSTN = [
   "Honey purchase (farm-gate)",
-  "Filtering, testing & processing",
+  "Filtering, moisture control & processing",
   "Epoxy-lined drums & packing",
-  "Inland haulage & port handling",
-  "Lot certification & pre-shipment lab",
-  "Ocean freight (FCL)",
+  "Inland haulage & Nhava Sheva port",
+  "ISO 17025 COA, Halal, Health & CEPA COO",
+  "Ocean freight (Nhava Sheva → Jebel Ali)",
   "Marine & rejection insurance"
 ];
 const COST_MAX = [2500, 500, 300, 300, 250, 600, 150];
 
 // Market evidence strictly from Trade Map 2025 files & official tariff schedules
 const MK = {
-  UK: { n: "United Kingdom", imp: 130.4, qty: 58975, g: 0.0, uv: 2210, share: 0.19, dutyTxt: "0% (CETA)", dutyScore: 5, line: "0409 00 00 90" },
-  US: { n: "United States", imp: 690.6, qty: 245979, g: -1.0, uv: 2807, share: 26.01, dutyTxt: "Volatile / AD", dutyScore: 3, line: "0409.00.00" },
-  DE: { n: "Germany", imp: 235.8, qty: 68151, g: -8.0, uv: 3460, share: 0.07, dutyTxt: "17.3% (MFN)", dutyScore: 2, line: "0409 00 00" },
-  JP: { n: "Japan", imp: 150.5, qty: 51644, g: -4.0, uv: 2914, share: 0.81, dutyTxt: "25.5% (WTO)", dutyScore: 1, line: "0409.00" },
-  FR: { n: "France", imp: 112.2, qty: 32247, g: -4.0, uv: 3479, share: 0.01, dutyTxt: "17.3% (MFN)", dutyScore: 2, line: "0409 00 00" }
+  AE: { n: "UAE", imp: 45.6, qty: 15772, g: 4.0, uv: 2894, share: 40.76, dutyTxt: "0% (CEPA)", dutyScore: 5, line: "0409 00 00" },
+  US: { n: "United States", imp: 690.6, qty: 245979, g: -1.0, uv: 2807, share: 26.01, dutyTxt: "AD + Volatile", dutyScore: 2, line: "0409.00.00" },
+  SA: { n: "Saudi Arabia", imp: 69.7, qty: 20746, g: -6.0, uv: 3362, share: 9.20, dutyTxt: "5% (GCC MFN)", dutyScore: 4, line: "0409 00 00" },
+  DE: { n: "Germany", imp: 235.8, qty: 68151, g: -8.0, uv: 3460, share: 0.07, dutyTxt: "17.3% (EU CET)", dutyScore: 2, line: "0409 00 00" },
+  JP: { n: "Japan", imp: 150.5, qty: 51644, g: -4.0, uv: 2914, share: 0.81, dutyTxt: "25.5% (WTO)", dutyScore: 1, line: "0409.00" }
 };
 
 function scoreMarket(k) {
   const m = MK[k];
-  const sSize = m.imp < 50 ? 1 : m.imp < 100 ? 2 : m.imp < 200 ? 3 : m.imp <= 400 ? 4 : 5;
+  const sSize = m.imp < 40 ? 1 : m.imp < 100 ? 2 : m.imp < 200 ? 3 : m.imp < 400 ? 4 : 5;
   const sGrow = m.g < -5 ? 1 : m.g < -1 ? 2 : m.g < 1 ? 3 : m.g < 3 ? 4 : 5;
   const sPrice = m.uv < 2000 ? 1 : m.uv < 2500 ? 2 : m.uv < 3000 ? 3 : m.uv < 3500 ? 4 : 5;
-  const sHead = m.share >= 20 ? 1 : m.share < 0.1 ? 2 : m.share >= 1 ? 3 : 4;
-  return [sSize, sGrow, sPrice, sHead, m.dutyScore];
+  const sFit = m.share < 0.5 ? 2 : m.share < 5 ? 4 : m.share < 15 ? 5 : 3;
+  return [sSize, sGrow, sPrice, sFit, m.dutyScore];
 }
 
-const CRIT = ["Size (imports $m)", "5-yr growth (%/yr)", "Unit value ($/t)", "Headroom (India %)", "Access (duty)"];
+const CRIT = ["Size (imports $m)", "5-yr growth (%/yr)", "Unit value ($/t)", "Channel fit / share", "Access (duty & AD)"];
 const PRE = {
-  "Base case": [25, 15, 15, 20, 25],
-  "Size-seeker": [45, 15, 10, 10, 20],
-  "Margin-seeker": [15, 10, 40, 15, 20],
-  "Risk-averse": [15, 15, 10, 15, 45]
+  "Base case": [20, 25, 15, 15, 25],
+  "Growth & Access": [15, 30, 15, 10, 30],
+  "Price-seeker": [15, 15, 35, 15, 20],
+  "Size-seeker": [45, 15, 10, 10, 20]
 };
 
 const ACCESS = {
-  UK: {
-    badge: "0% Preferential · No Remedies",
+  AE: {
+    badge: "0% CEPA · No Remedies",
     badgeClass: "ok",
     tariffs: [
-      { exp: "India (UK–India CETA, 15 Jul 2026)", mfn: "16.00%", pref: "0.00%", basis: "Category A (UK Trade Tariff); MacMap 2026 lags at 16% MFN" },
-      { exp: "New Zealand (UK #2 · 23.8% share)", mfn: "16.00%", pref: "0.00%", basis: "UK–NZ FTA (31 May 2023) & CPTPP (22 Jun 2026)" },
-      { exp: "China (UK #1 · 34.8% share)", mfn: "16.00%", pref: "16.00%", basis: "No FTA / not DCTS; pays MFN" },
-      { exp: "Argentina (Global ESI rival)", mfn: "16.00%", pref: "16.00%", basis: "No FTA / not DCTS; pays MFN" },
-      { exp: "Ukraine (1.3% UK share)", mfn: "16.00%", pref: "0.00%", basis: "UK–Ukraine FTA (10 May 2022)" }
+      { exp: "India (UAE #1 · 40.8% share)", mfn: "5.00%", pref: "0.00%", basis: "India–UAE CEPA Annex 2B Cat A (1 May 2022) + DGFT COO" },
+      { exp: "New Zealand (UAE #4 · 6.8%; global #1)", mfn: "5.00%", pref: "0.00%", basis: "NZ–UAE CEPA (entered into force 28 Aug 2025)" },
+      { exp: "China (UAE #5 · 5.7%; global #2)", mfn: "5.00%", pref: "5.00%", basis: "No UAE FTA; pays GCC MFN 5% CIF" },
+      { exp: "Argentina & Brazil (Top ESI rivals)", mfn: "5.00%", pref: "5.00%", basis: "No UAE FTA; pays GCC MFN 5% CIF" },
+      { exp: "Viet Nam (ESI 0.77 · UAE #7, 3.5%)", mfn: "5.00%", pref: "0% / Phased", basis: "UAE–Vietnam CEPA (entered into force 3 Feb 2026)" }
     ],
-    remedies: "None. Confirmed 0 active anti-dumping, countervailing, or safeguard measures in both MacMap and the official UK Trade Tariff / UK Trade Remedies Service.",
-    ntmCount: "58 import measures in official UK Trade Tariff (0409 00 00 90: tariff schedules, 0% VAT, Veterinary CHED-P & Organic controls). Note: MacMap shows 0 ('No data available' for UK 040900).",
+    remedies: "None. Zero active anti-dumping, countervailing, or safeguard duties on HS 040900 under the GCC Bureau of Technical Secretariat (TSAIP).",
+    ntmCount: "3 binding UAE regulatory pillars (MOCCAE ZAD, MoIAT ECAS / GSO 147, Dubai Municipality FIRS; MacMap/WITS MAST measure counts require portal login; 5% UAE VAT applies).",
     ntms: [
-      "<strong>SPS (Residues &amp; Health):</strong> Country must hold an approved UK Residue Monitoring Plan (India is listed) covering antibiotics &amp; pesticides; consignments require official <strong>GB Health Certificate (GBHC450)</strong> and Border Control Post veterinary check (<strong>CHED-P / N853</strong>).",
-      "<strong>TBT (Composition &amp; Labelling — Honey (England) Regulations 2015):</strong> Moisture <strong>≤ 20%</strong> (heather/baker's ≤ 23%), <strong>HMF ≤ 40 mg/kg</strong> (≤ 80 mg/kg declared tropical origin), mandatory country-of-origin declaration &amp; blend disclosure.",
-      "<strong>Licensing / Registration:</strong> No import licence quota, but Indian processing plant must be <strong>EIC-registered</strong> for GB POAO export, exporter must meet <strong>DGFT MEP (≥ $1,400/t FOB, no blending)</strong>, and UK importer pre-notifies via <strong>IPAFFS</strong>."
+      "<strong>SPS (Food Safety &amp; Residues — MOCCAE):</strong> Official Health Certificate from Indian competent authority, <strong>ISO 17025 Certificate of Analysis</strong> confirming antibiotic/pesticide MRL compliance, and recognized <strong>Halal certificate</strong>.",
+      "<strong>TBT (Quality &amp; Labelling — MoIAT ECAS / UAE.S GSO 147 &amp; GSO 9):</strong> Mandatory <strong>ECAS Conformity Certificate</strong> (Cabinet Res. 49/2016); moisture <strong>≤ 20%</strong> (heather ≤ 23%), <strong>HMF ≤ 40 mg/kg</strong> (≤ 80 mg/kg tropical), reducing sugars ≥ 60 g/100g, diastase ≥ 8, plus <strong>Arabic + English labelling</strong>.",
+      "<strong>Licensing / Registration (ZAD &amp; FIRS):</strong> Mandatory product/SKU registration in federal <strong>MOCCAE ZAD</strong> system, consignment clearance via <strong>Dubai Municipality FIRS</strong>, plus India <strong>DGFT MEP (≥ $1,400/t FOB) &amp; digital CEPA COO</strong>."
     ],
-    risk: "Primary border risks: incomplete GBHC450/IPAFFS paperwork or antibiotic/C4-sugar test failures at BCP; Cape/Red Sea freight volatility."
+    risk: "Main UAE risks: GSO 147 lab failures (high HMF/moisture or C4 sugar adulteration), missing ECAS/ZAD registration, and Strait of Hormuz war-risk freight surcharges."
   },
   US: {
     badge: "AD/CVD & Tariff Volatility",
     badgeClass: "warn",
     tariffs: [
-      { exp: "India", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "MFN + US AD cash deposit + surcharge risk" },
-      { exp: "Argentina (ESI rival)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
-      { exp: "Viet Nam (ESI rival)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
-      { exp: "China", mfn: "1.9¢/kg", pref: "+25% Sec 301 + AD", basis: "Heavy Section 301 + AD duties" }
+      { exp: "India", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "MFN + US Antidumping cash deposit + surcharge risk" },
+      { exp: "Argentina (ESI 0.77)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
+      { exp: "Viet Nam (ESI 0.77)", mfn: "1.9¢/kg", pref: "1.9¢/kg + AD", basis: "Subject to US AD duty order on raw honey" },
+      { exp: "China", mfn: "1.9¢/kg", pref: "+25% Sec 301 + AD", basis: "Section 301 + AD duties" }
     ],
     remedies: "Active US Commerce Department Antidumping (AD) orders on raw honey from India, Argentina, Brazil, Viet Nam, and China.",
     ntmCount: "High regulatory & trade-remedy burden (USITC HTS 0409.00.00 + FDA + CBP).",
     ntms: [
-      "<strong>SPS (FDA Food Safety):</strong> Mandatory FDA Prior Notice, Foreign Supplier Verification Program (FSVP), zero-tolerance antibiotic residues.",
-      "<strong>TBT (FDA Honey Labelling):</strong> Proper statement of identity, net weight, pure-honey purity (no undeclared corn/rice syrup).",
-      "<strong>Licensing / Registration:</strong> FDA food facility registration + CBP AD/CVD cash deposit bonding at entry."
+      "<strong>SPS (FDA):</strong> FDA Prior Notice, Foreign Supplier Verification Program (FSVP), zero-tolerance antibiotic residues.",
+      "<strong>TBT (FDA Labelling):</strong> Identity statement, net weight, pure-honey authenticity.",
+      "<strong>Licensing / Registration:</strong> FDA facility registration + CBP AD/CVD bonding."
     ],
-    risk: "High concentration risk (78% of India's honey already goes to the US) plus active AD duties and 2025–26 tariff surcharge swings."
+    risk: "High single-market risk (77.7% of India's honey exports already go to the US) plus AD cash deposits and tariff swings."
+  },
+  SA: {
+    badge: "5% GCC MFN · SFDA Strict",
+    badgeClass: "ok",
+    tariffs: [
+      { exp: "India", mfn: "5.00%", pref: "5.00%", basis: "GCC Common Customs Tariff (no India–GCC FTA yet)" },
+      { exp: "New Zealand", mfn: "5.00%", pref: "5.00%", basis: "Pays GCC 5% MFN (NZ–GCC FTA pending)" },
+      { exp: "Germany / China", mfn: "5.00%", pref: "5.00%", basis: "Pays GCC 5% MFN" }
+    ],
+    remedies: "None active on HS 040900 under GCC TSAIP.",
+    ntmCount: "GSO 147 + Saudi Food & Drug Authority (SFDA) border controls.",
+    ntms: [
+      "<strong>SPS (SFDA):</strong> Health Certificate, Halal Certificate, ISO 17025 lab report for antibiotics &amp; pesticides.",
+      "<strong>TBT (GSO 147 &amp; SFDA):</strong> Moisture ≤ 20%, HMF ≤ 40 mg/kg (≤ 80 tropical), Arabic labelling.",
+      "<strong>Licensing / Registration:</strong> SFDA facility &amp; product registration + SABER/FASAH clearance."
+    ],
+    risk: "Strong unit value ($3,362/t) as Plan B, though 5-yr import value shrank −6%/yr and India lacks a 0% FTA."
   },
   DE: {
     badge: "17.3% EU CET · Strict NMR",
     badgeClass: "warn",
     tariffs: [
       { exp: "India", mfn: "17.30%", pref: "17.30%", basis: "EU Common External Tariff (India–EU FTA not yet in force)" },
-      { exp: "Argentina", mfn: "17.30%", pref: "17.30%", basis: "MFN rate (Mercosur FTA pending)" },
-      { exp: "Ukraine", mfn: "17.30%", pref: "0% (TRQ)", basis: "EU–Ukraine DCFTA / tariff quota regime" }
+      { exp: "Argentina", mfn: "17.30%", pref: "17.30%", basis: "MFN rate" },
+      { exp: "Ukraine", mfn: "17.30%", pref: "0% (TRQ)", basis: "EU–Ukraine DCFTA / tariff quota" }
     ],
     remedies: "None active in EU TARIC on HS 04090000.",
     ntmCount: "EU TARIC 0409 00 00 + EU Honey Directive (2001/110/EC, amended 2024).",
     ntms: [
-      "<strong>SPS (EU Residue Plan &amp; TRACES):</strong> Approved EU residue monitoring plan, official health certificate, and TRACES NT CHED-P border control.",
-      "<strong>TBT (EU Honey Directive 2024 revision):</strong> Moisture ≤ 20%, HMF ≤ 40 mg/kg, plus mandatory exact country-of-origin percentages for blends; German packers run strict NMR authenticity screening.",
-      "<strong>Licensing / Registration:</strong> EIC-listed EU-approved Indian establishment + DGFT no-blending &amp; MEP compliance."
+      "<strong>SPS:</strong> Approved EU residue plan, official health certificate, TRACES NT CHED-P.",
+      "<strong>TBT:</strong> Moisture ≤ 20%, HMF ≤ 40 mg/kg, mandatory % origin blend labels, strict NMR authenticity testing.",
+      "<strong>Licensing / Registration:</strong> EIC-listed EU-approved Indian establishment + DGFT MEP."
     ],
-    risk: "17.3% duty barrier puts India at a sharp disadvantage vs EU/Ukraine suppliers; Germany imports declined −8%/yr over 5 years."
+    risk: "17.3% duty disadvantage and −8%/yr 5-yr import contraction."
   },
   JP: {
     badge: "25.5% WTO Duty · Excluded",
     badgeClass: "warn",
     tariffs: [
       { exp: "India", mfn: "25.50%", pref: "25.50%", basis: "WTO bound rate (0409.00 excluded from Japan–India EPA)" },
-      { exp: "New Zealand", mfn: "25.50%", pref: "0% (CPTPP)", basis: "Duty-free phase-out under CPTPP" },
-      { exp: "China (Top supplier)", mfn: "25.50%", pref: "25.50%", basis: "Pays WTO bound rate" }
+      { exp: "New Zealand", mfn: "25.50%", pref: "0% (CPTPP)", basis: "Duty-free under CPTPP" },
+      { exp: "China", mfn: "25.50%", pref: "25.50%", basis: "Pays WTO bound rate" }
     ],
     remedies: "None active on HS 040900.",
     ntmCount: "Japan Customs 0409.00 + MHLW Food Sanitation Act controls.",
     ntms: [
-      "<strong>SPS (MHLW Positive List):</strong> Strict MRLs on antibiotics, synthetic pyrethroids, and glyphosate; port sampling inspection.",
-      "<strong>TBT (Japan Fair Trade Council):</strong> Moisture, diastase, HMF limits, and Japanese-language retail/origin labelling.",
-      "<strong>Licensing / Registration:</strong> Mandatory Import Notification under Japan Food Sanitation Act prior to customs clearance."
+      "<strong>SPS (MHLW):</strong> Strict antibiotic, synthetic pyrethroid &amp; glyphosate MRLs.",
+      "<strong>TBT:</strong> Moisture, diastase, HMF limits + Japanese origin labelling.",
+      "<strong>Licensing / Registration:</strong> MHLW Import Notification prior to customs entry."
     ],
-    risk: "25.5% tariff wall locks out price-competitive bulk Indian honey compared to CPTPP partners."
-  },
-  FR: {
-    badge: "17.3% EU CET · High Scrutiny",
-    badgeClass: "warn",
-    tariffs: [
-      { exp: "India", mfn: "17.30%", pref: "17.30%", basis: "EU Common External Tariff (no FTA in force)" },
-      { exp: "Spain / EU partners", mfn: "17.30%", pref: "0.00%", basis: "EU Single Market free circulation" },
-      { exp: "Ukraine", mfn: "17.30%", pref: "0% (TRQ)", basis: "EU–Ukraine DCFTA / tariff quota regime" }
-    ],
-    remedies: "None active in EU TARIC on HS 04090000.",
-    ntmCount: "EU TARIC 0409 00 00 + DGCCRF authenticity enforcement.",
-    ntms: [
-      "<strong>SPS:</strong> Approved EU residue plan, official health certificate, and TRACES CHED-P inspection.",
-      "<strong>TBT:</strong> EU Honey Directive origin &amp; % blend rules + French DGCCRF pollen/floral-source verification.",
-      "<strong>Licensing / Registration:</strong> EIC-listed EU establishment + TRACES pre-notification."
-    ],
-    risk: "High 17.3% duty and negligible historical Indian presence (0.01% share)."
+    risk: "25.5% tariff wall locks out bulk Indian honey."
   }
 };
 
 const CHK = [
-  "IEC, APEDA & EIC establishment registration (India)",
+  "IEC, APEDA & EIC export registration (India)",
   "DGFT MEP ($1,400/t FOB) & 100% Indian origin verified",
-  "UK buyer contract with CIF surcharge & CETA origin clause",
-  "Pre-shipment lab report (antibiotics, HMF, moisture ≤ 20%, NMR)",
-  "GB Health Certificate (GBHC450) issued by Indian authority",
-  "UK importer IPAFFS pre-notification (CHED-P / N853)",
-  "UK-compliant drum labels (origin, batch lot, net weight)",
-  "Suez FCL container booking & rejection insurance"
+  "Digital India–UAE CEPA Certificate of Origin workflow",
+  "ISO 17025 lab COA (GSO 147: moisture ≤ 20%, HMF ≤ 40, no C4/antibiotics)",
+  "Recognized Halal certificate & Indian Health Certificate",
+  "MoIAT ECAS conformity & MOCCAE ZAD product registration",
+  "Arabic + English drum/pack labels (GSO 9 compliant)",
+  "Dubai buyer CIF contract (with Gulf surcharge clause) & marine insurance"
 ];
 
 function bind(id, key) {
@@ -841,12 +835,11 @@ function calc() {
   const shareMkt = vol / topM.qty;
   const cost = S.c.reduce((a, b) => a + b, 0);
   const margin = S.price - cost;
-  const freight = S.c[5];
-  const lotSize = Math.min(20, vol * 0.25); // 1 container = 20 t (or proportional if small)
+  const hormuzShock = 200; // +$4,000 per 20 t container = +$200/t
+  const lotSize = Math.min(20, vol * 0.25);
   const keptVol = Math.max(0, vol - lotSize);
   const bulkResalePrice = 1900;
 
-  // 5 scenarios aligned to Honey_Export_Business_Deck.pptx Slide 3
   const fShockVol = Math.round(vol * (100 / 120) * 10) / 10;
   const pShockPrice = S.price * 0.9;
   const scenarios = [
@@ -859,12 +852,12 @@ function calc() {
       note: `${vol.toFixed(0)} t at base margin`
     },
     {
-      n: "Freight ×2 (Cape)",
+      n: "Hormuz freight (+$200/t)",
       v: fShockVol,
-      m: margin - freight,
+      m: margin - hormuzShock,
       extraFix: 0,
-      p: fShockVol * (margin - freight) - S.fixed,
-      note: `−16.7% vol, −$${freight}/t freight`
+      p: fShockVol * (margin - hormuzShock) - S.fixed,
+      note: `−16.7% vol, +$4k/FCL surcharge`
     },
     {
       n: "Price −10%",
@@ -880,15 +873,15 @@ function calc() {
       m: ((keptVol * margin + lotSize * (bulkResalePrice - cost)) / (vol || 1)),
       extraFix: 5000,
       p: keptVol * margin + lotSize * (bulkResalePrice - cost) - (S.fixed + 5000),
-      note: `20 t resold at $1,900 + $5k lab`
+      note: `20 t resold at $1,900 + $5k test/demurrage`
     },
     {
       n: "Worst case (all 3)",
       v: vol,
-      m: ((keptVol * (pShockPrice - cost - freight) + lotSize * (bulkResalePrice - cost - freight)) / (vol || 1)),
+      m: ((keptVol * (pShockPrice - cost - hormuzShock) + lotSize * (bulkResalePrice - cost - hormuzShock)) / (vol || 1)),
       extraFix: 5000,
-      p: keptVol * (pShockPrice - cost - freight) + lotSize * (bulkResalePrice - cost - freight) - (S.fixed + 5000),
-      note: `Price −10%, Freight ×2, 20 t refused`
+      p: keptVol * (pShockPrice - cost - hormuzShock) + lotSize * (bulkResalePrice - cost - hormuzShock) - (S.fixed + 5000),
+      note: `Price −10%, +$200/t freight, 20 t refused`
     }
   ];
 
@@ -909,11 +902,11 @@ function render() {
   $("rca").textContent = R.rca.toFixed(2);
   $("rcaBand").textContent = "→ " + rcaBand(R.rca);
 
-  const ukDiff = (S.price / 2210 - 1) * 100;
+  const uaeDiff = (S.price / 2894 - 1) * 100;
   $("edgePrice").textContent = usdf(S.price) + "/t";
-  $("prem").textContent = (ukDiff >= 0 ? "+" : "−") + Math.abs(ukDiff).toFixed(1) + "%";
-  $("prem").classList.toggle("bad", ukDiff < -15);
-  $("premTxt").textContent = `Your CIF price vs UK 2025 avg import price ($2,210/t). India's 2025 world export avg is $1,907/t (−33% below world import avg $2,826/t).`;
+  $("prem").textContent = (uaeDiff >= 0 ? "+" : "−") + Math.abs(uaeDiff).toFixed(1) + "%";
+  $("prem").classList.toggle("bad", uaeDiff < -25);
+  $("premTxt").textContent = `Your CIF Jebel Ali price vs. UAE 2025 avg import price ($2,894/t) — and +${Math.round((S.price / 1779 - 1) * 100)}% above India's $1,779/t bulk average to UAE.`;
 
   // Step 3
   CRIT.forEach((n, i) => $("w" + i + "v").textContent = Math.round(S.w[i] / tw * 100));
@@ -921,7 +914,7 @@ function render() {
   $("winTitle").textContent = `${R.topM.n} wins with ${R.res[0].s.toFixed(2)} / 5.00`;
   $("bars").innerHTML = R.res.map((r, i) => `
     <div class="${i ? "" : "w"}">
-      <span>${r.k}</span>
+      <span>${MK[r.k].n}</span>
       <s style="width:${(r.s / 5 * 100).toFixed(1)}%"></s>
       <em>${r.s.toFixed(2)}</em>
     </div>`).join("");
@@ -929,7 +922,7 @@ function render() {
   $("ev").innerHTML = `
     <tr>
       <th>Market</th><th>Imports $m</th><th>5-yr %/yr</th><th>Unit val $/t</th>
-      <th>India share</th><th>Duty (India)</th><th>Scores (S · G · P · H · A)</th><th>Total</th>
+      <th>India share</th><th>Duty (India)</th><th>Scores (S · G · P · F · A)</th><th>Total</th>
     </tr>` +
     R.res.map((r, i) => {
       const m = MK[r.k], sc = scoreMarket(r.k);
@@ -956,8 +949,8 @@ function render() {
   const shPct = R.shareMkt * 100;
   $("share").textContent = shPct.toFixed(2) + "%";
   $("shareTxt").textContent = `${nf(R.vol)} t out of ${nf(R.topM.qty)} t total ${R.topM.n} imports. ` +
-    (shPct < 0.08 ? "Conservative starter volume." : shPct <= 0.5 ? "Realistic Year-1 target for a new entrant." : shPct <= 1.2 ? "Ambitious: requires multiple packer contracts." : "Aggressive (>1.2%): verify supply & buyer pipeline.");
-  $("shareBar").style.width = Math.min(100, shPct / 1.0 * 100) + "%";
+    (shPct < 0.3 ? "Conservative starter volume." : shPct <= 1.5 ? "Realistic Year-1 target (~1.1% of India's existing UAE volume)." : shPct <= 3.0 ? "Ambitious: requires multi-packer contracts." : "Aggressive: verify supply & buyer pipeline.");
+  $("shareBar").style.width = Math.min(100, shPct / 2.5 * 100) + "%";
 
   // Step 5
   $("mPrice").textContent = usdf(S.price) + "/t";
@@ -1003,7 +996,7 @@ function render() {
     <p><strong>Trade remedies:</strong> ${a.remedies}</p>
     <p><strong>NTM count &amp; scope:</strong> ${a.ntmCount}</p>
     <ul>${a.ntms.map(x => `<li>${x}</li>`).join("")}</ul>
-    <p class="box ${S.acc === "UK" ? "amber" : "red"}" style="margin:8px 0 0">${a.risk}</p>`;
+    <p class="box ${S.acc === "AE" ? "amber" : "red"}" style="margin:8px 0 0">${a.risk}</p>`;
 
   $("readyTxt").textContent = R.ready + "%";
   $("readyBar").style.width = R.ready + "%";
@@ -1011,7 +1004,7 @@ function render() {
   // Live Hero Summary Label
   $("lTariffLine").textContent = R.topM.line;
   $("lMkt").textContent = R.topM.n;
-  $("lEdge").textContent = `${R.rca.toFixed(1)} · ${ukDiff >= 0 ? "+" : "−"}${Math.abs(ukDiff).toFixed(0)}% vs UK`;
+  $("lEdge").textContent = `${R.rca.toFixed(1)} · ${uaeDiff >= 0 ? "+" : "−"}${Math.abs(uaeDiff).toFixed(0)}% vs UAE`;
   $("lVol").textContent = `${nf(R.vol)} t (${fcl} FCL)`;
   $("lRev").textContent = usdf(R.rev);
   $("lProf").textContent = usdk(R.scenarios[0].p);
