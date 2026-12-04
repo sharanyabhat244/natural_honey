@@ -376,10 +376,10 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
     <section class="panel" id="p-product">
       <h2>Step 1 · Product &amp; HS address</h2>
       <div class="kpi-strip">
-        <div class="kpi-mini"><span>India 2025 Exports</span><b>$228.9m</b><span class="small">120,071 tonnes</span></div>
-        <div class="kpi-mini"><span>World Honey Exports</span><b>$2.30bn</b><span class="small">$2,298.0m (2025)</span></div>
-        <div class="kpi-mini"><span>Global Share &amp; Rank</span><b>10.0% · #3</b><span class="small">Behind NZ (#1) &amp; China (#2)</span></div>
-        <div class="kpi-mini"><span>2020 → 2025 Growth</span><b>×2.7 (+22%/yr)</b><span class="small">$83.4m → $228.9m</span></div>
+        <div class="kpi-mini"><span>India 2025 Exports</span><b>$228.9m</b><span class="small">120,071 t · ×3.24 since 2016</span></div>
+        <div class="kpi-mini"><span>2016 → 2025 CAGR</span><b>+13.9%/yr</b><span class="small">$70.8m → $228.9m (World +0.4%)</span></div>
+        <div class="kpi-mini"><span>Global Share &amp; Rank</span><b>10.0% · #3</b><span class="small">Up from 3.2% in 2016</span></div>
+        <div class="kpi-mini"><span>RCA (2016 → 2025)</span><b>1.92 → 5.39</b><span class="small">Crossed 4.0 permanently in 2022</span></div>
         <div class="kpi-mini"><span>US Concentration Risk</span><b>77.7%</b><span class="small">$177.8m to one buyer</span></div>
       </div>
       <div class="cols">
@@ -396,6 +396,11 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
           <p><strong>Origin &amp; quality positioning:</strong> India's DGFT export policy requires natural honey under ITC-HS <code>04090000</code> to be <em>wholly Indian origin with no blending</em>, qualifying directly for 0% preferential duty under India–UAE CEPA Rules of Origin.</p>
           <p class="small">DGFT Minimum Export Price (MEP): US$ 1,400/t FOB (extended through 31 Dec 2026 via Notification No. 09/2026-27). Our UAE CIF plan ($2,550/t) clears this floor by ~$1,040/t.</p>
         </div>
+      </div>
+      <div class="box" style="margin-top:20px">
+        <h3>10-Year Export Trajectory (2016–2025, ITC Trade Map)</h3>
+        <p class="small">India's honey exports more than tripled from <strong>$70.8m (2016)</strong> to <strong>$228.9m (2025)</strong> (+13.9%/yr 9-yr CAGR), while global exports stayed nearly flat (+0.4%/yr).</p>
+        <div class="scroll" id="tsProduct"></div>
       </div>
     </section>
 
@@ -451,6 +456,11 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
           </div>
         </div>
       </div>
+      <div class="box" style="margin-top:20px">
+        <h3>10-Year Competitiveness &amp; UAE Penetration (2016–2025)</h3>
+        <p class="small">India's RCA rose from <strong>1.92 (2016)</strong> to <strong>5.39 (2025)</strong>, while its share of UAE honey imports climbed 4× from <strong>9.5% ($2.9m)</strong> to <strong>40.8% ($18.6m)</strong> — accelerating after India–UAE CEPA took effect in May 2022.</p>
+        <div class="scroll" id="tsEdge"></div>
+      </div>
     </section>
 
     <!-- STEP 3 -->
@@ -469,6 +479,11 @@ td.wraptxt, th.wraptxt { white-space: normal; min-width: 150px; }
       <div class="box scroll" style="margin-top:20px">
         <table id="ev"></table>
         <p class="small" style="margin-top:8px">Scoring rubric: <strong>Size</strong> (&lt;$40m=1, 40–100=2, 100–200=3, 200–400=4, &gt;$400m=5) · <strong>Growth</strong> (&lt;−5%=1, −5 to −1=2, −1 to +1=3, +1 to +3=4, ≥+3%=5) · <strong>Price</strong> (&lt;$2,000=1, 2,000–2,500=2, 2,500–3,000=3, 3,000–3,500=4, ≥$3,500=5) · <strong>Channel fit / share</strong> (&lt;0.5% unproven=2, 0.5–5% emerging=4, 5–15% balanced=5, &gt;15% anchored/hub=3) · <strong>Access</strong> (&gt;20% duty=1, 10–20% or AD volatile=2, 5% MFN=4, 0% CEPA=5).</p>
+      </div>
+      <div class="box scroll" style="margin-top:20px">
+        <h3>10-Year Market Import Trajectory (2016–2025, $ million)</h3>
+        <p class="small">UAE is the only shortlist market with positive growth on both the 9-year (+4.6%/yr) and 5-year (+4.0%/yr) horizons.</p>
+        <div id="tsMarkets"></div>
       </div>
     </section>
 
@@ -622,13 +637,32 @@ const COSTN = [
 ];
 const COST_MAX = [2500, 500, 300, 300, 250, 600, 150];
 
-// Market evidence strictly from Trade Map 2025 files & official tariff schedules
+// 2016-2025 Time Series Data (ITC Trade Map, USD million)
+const YRS = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
+const TS_IND = [70.8, 104.1, 102.0, 100.9, 83.4, 136.7, 229.3, 171.0, 182.6, 228.9];
+const TS_WLD = [2226, 2382, 2251, 1977, 2307, 2701, 2671, 2140, 2295, 2298];
+const TS_RCA = [1.92, 2.57, 2.67, 2.92, 2.27, 2.82, 4.53, 4.26, 4.22, 5.39];
+const TS_IND_UAE = [2.89, 3.36, 3.62, 3.93, 4.88, 6.56, 10.76, 9.66, 15.42, 18.61];
+const TS_UAE_SH = [9.5, 9.8, 11.7, 13.7, 14.4, 17.5, 26.8, 28.0, 40.1, 40.8];
+
+function sparkSvg(vals, color, unit) {
+  const w = 220, h = 42, pad = 4;
+  const mn = Math.min(...vals) * 0.9, mx = Math.max(...vals) * 1.05 || 1;
+  const pts = vals.map((v, i) => {
+    const x = pad + (i / (vals.length - 1)) * (w - 2 * pad);
+    const y = h - pad - ((v - mn) / (mx - mn || 1)) * (h - 2 * pad);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).join(" ");
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline fill="none" stroke="${color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/></svg>`;
+}
+
+// Market evidence strictly from Trade Map 2016-2025 files & official tariff schedules
 const MK = {
-  AE: { n: "UAE", imp: 45.6, qty: 15772, g: 4.0, uv: 2894, share: 40.76, dutyTxt: "0% (CEPA)", dutyScore: 5, line: "0409 00 00" },
-  US: { n: "United States", imp: 690.6, qty: 245979, g: -1.0, uv: 2807, share: 26.01, dutyTxt: "AD + Volatile", dutyScore: 2, line: "0409.00.00" },
-  SA: { n: "Saudi Arabia", imp: 69.7, qty: 20746, g: -6.0, uv: 3362, share: 9.20, dutyTxt: "5% (GCC MFN)", dutyScore: 4, line: "0409 00 00" },
-  DE: { n: "Germany", imp: 235.8, qty: 68151, g: -8.0, uv: 3460, share: 0.07, dutyTxt: "17.3% (EU CET)", dutyScore: 2, line: "0409 00 00" },
-  JP: { n: "Japan", imp: 150.5, qty: 51644, g: -4.0, uv: 2914, share: 0.81, dutyTxt: "25.5% (WTO)", dutyScore: 1, line: "0409.00" }
+  AE: { n: "UAE", imp: 45.6, qty: 15772, g: 4.0, g9: 4.6, uv: 2894, share: 40.76, dutyTxt: "0% (CEPA)", dutyScore: 5, line: "0409 00 00", ts: [30.4, 34.2, 30.8, 28.7, 33.9, 37.4, 40.1, 34.5, 38.4, 45.6] },
+  US: { n: "United States", imp: 690.6, qty: 245979, g: -1.0, g9: 5.6, uv: 2807, share: 26.01, dutyTxt: "AD + Volatile", dutyScore: 2, line: "0409.00.00", ts: [422.4, 568.7, 483.8, 416.9, 441.5, 668.8, 794.3, 584.7, 650.2, 690.6] },
+  SA: { n: "Saudi Arabia", imp: 69.7, qty: 20746, g: -6.0, g9: 5.9, uv: 3362, share: 9.20, dutyTxt: "5% (GCC MFN)", dutyScore: 4, line: "0409 00 00", ts: [41.8, 66.1, 77.3, 73.0, 105.1, 87.1, 84.6, 66.4, 68.7, 69.7] },
+  DE: { n: "Germany", imp: 235.8, qty: 68151, g: -8.0, g9: -1.9, uv: 3460, share: 0.07, dutyTxt: "17.3% (EU CET)", dutyScore: 2, line: "0409 00 00", ts: [279.1, 314.0, 307.1, 255.4, 279.5, 314.8, 304.4, 230.8, 230.8, 235.8] },
+  JP: { n: "Japan", imp: 150.5, qty: 51644, g: -4.0, g9: -0.5, uv: 2914, share: 0.81, dutyTxt: "25.5% (WTO)", dutyScore: 1, line: "0409.00", ts: [158.0, 143.0, 145.5, 144.5, 173.7, 169.9, 168.9, 145.0, 136.9, 150.5] }
 };
 
 function scoreMarket(k) {
@@ -921,7 +955,7 @@ function render() {
 
   $("ev").innerHTML = `
     <tr>
-      <th>Market</th><th>Imports $m</th><th>5-yr %/yr</th><th>Unit val $/t</th>
+      <th>Market</th><th>Imports $m</th><th>5Y %/yr</th><th>9Y CAGR (16–25)</th><th>Unit val $/t</th>
       <th>India share</th><th>Duty (India)</th><th>Scores (S · G · P · F · A)</th><th>Total</th>
     </tr>` +
     R.res.map((r, i) => {
@@ -930,6 +964,7 @@ function render() {
         <td>${m.n}</td>
         <td>$${m.imp.toFixed(1)}m</td>
         <td>${m.g > 0 ? "+" : ""}${m.g.toFixed(1)}%</td>
+        <td>${m.g9 > 0 ? "+" : ""}${m.g9.toFixed(1)}%</td>
         <td>$${nf(m.uv)}</td>
         <td>${m.share.toFixed(2)}%</td>
         <td>${m.dutyTxt}</td>
@@ -937,6 +972,31 @@ function render() {
         <td><b>${r.s.toFixed(2)}</b></td>
       </tr>`;
     }).join("");
+
+  $("tsProduct").innerHTML = `
+    <table>
+      <tr><th>Metric (2016–2025)</th>${YRS.map(y => `<th>${y}</th>`).join("")}<th>9Y CAGR</th><th>Trend</th></tr>
+      <tr class="win"><td>India honey exports ($m)</td>${TS_IND.map(v => `<td>$${v.toFixed(1)}m</td>`).join("")}<td><b>+13.9%</b></td><td>${sparkSvg(TS_IND, "var(--leaf)")}</td></tr>
+      <tr><td>World honey exports ($m)</td>${TS_WLD.map(v => `<td>$${v.toLocaleString()}m</td>`).join("")}<td>+0.4%</td><td>${sparkSvg(TS_WLD, "#b57c16")}</td></tr>
+      <tr><td>India world share (%)</td>${TS_IND.map((v, i) => `<td>${(v / TS_WLD[i] * 100).toFixed(1)}%</td>`).join("")}<td>3.2% → 10.0%</td><td>${sparkSvg(TS_IND.map((v, i) => v / TS_WLD[i] * 100), "var(--leaf)")}</td></tr>
+    </table>`;
+
+  $("tsEdge").innerHTML = `
+    <table>
+      <tr><th>Indicator (2016–2025)</th>${YRS.map(y => `<th>${y}</th>`).join("")}<th>Change</th><th>Trend</th></tr>
+      <tr class="win"><td>India Honey RCA</td>${TS_RCA.map(v => `<td>${v.toFixed(2)}</td>`).join("")}<td><b>×2.81</b></td><td>${sparkSvg(TS_RCA, "var(--leaf)")}</td></tr>
+      <tr><td>India → UAE ($m)</td>${TS_IND_UAE.map(v => `<td>$${v.toFixed(2)}m</td>`).join("")}<td><b>+23.0%/yr</b></td><td>${sparkSvg(TS_IND_UAE, "#d97706")}</td></tr>
+      <tr><td>India share in UAE (%)</td>${TS_UAE_SH.map(v => `<td>${v.toFixed(1)}%</td>`).join("")}<td><b>+31.3 pp</b></td><td>${sparkSvg(TS_UAE_SH, "var(--leaf)")}</td></tr>
+    </table>`;
+
+  $("tsMarkets").innerHTML = `
+    <table>
+      <tr><th>Market ($m)</th>${YRS.map(y => `<th>${y}</th>`).join("")}<th>9Y CAGR</th><th>Trend</th></tr>
+      ${Object.keys(MK).map(k => {
+        const m = MK[k];
+        return `<tr class="${k === R.topK ? "win" : ""}"><td>${m.n}</td>${m.ts.map(v => `<td>$${v.toFixed(1)}</td>`).join("")}<td><b>${m.g9 > 0 ? "+" : ""}${m.g9.toFixed(1)}%</b></td><td>${sparkSvg(m.ts, k === "AE" ? "var(--leaf)" : "#8c734b")}</td></tr>`;
+      }).join("")}
+    </table>`;
 
   // Step 4
   const fcl = (R.vol / 20).toFixed(1);
